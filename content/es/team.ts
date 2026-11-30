@@ -25,15 +25,18 @@ export const teamEs: Record<string, TeamEs> = {
   },
   "bianca-esparza": {
     role: "Esteticista licenciada",
-    short: "Faciales, peelings y reducción de vello con láser con el equipo de estética.",
-    bio: ["Bianca es esteticista licenciada en el equipo de Olivo y trabaja en faciales, peelings y el programa de reducción de vello con láser bajo la dirección de la Dra. Olivo."],
-    focus: ["Faciales y peelings", "Reducción de vello con láser", "Revisiones de salud de la piel"],
+    short: "Faciales, peelings y reducción de vello con láser, en inglés y español.",
+    bio: ["Bianca es esteticista licenciada en el equipo de Olivo y trabaja en faciales, peelings y el programa de reducción de vello con láser bajo la dirección de la Dra. Olivo. Habla inglés y español."],
+    focus: ["Faciales y peelings", "Reducción de vello con láser", "Revisiones de salud de la piel", "Atención al paciente en español"],
   },
   "valeria-mendez": {
     role: "Esteticista licenciada",
-    short: "Faciales, tratamientos corporales y atención al paciente en inglés y español.",
-    bio: ["Valeria es esteticista licenciada en el equipo de Olivo. Trabaja en faciales y tratamientos corporales con dispositivos, y ayuda a que los pacientes de habla hispana se sientan como en casa en la clínica."],
-    focus: ["Faciales", "Sesiones de Emsculpt Neo y Exion", "Atención al paciente en español"],
+    short: "Tratamientos con láser, peelings químicos y cuidado de la piel uno a uno.",
+    bio: [
+      "Con 6 años de experiencia en estética médica y tratamientos con láser, a Valeria le apasiona ayudar a sus clientes a sentirse seguros en su piel.",
+      "Su enfoque combina un trato individual, tratamientos avanzados y atención al detalle para lograr resultados que realzan la belleza natural de cada cliente. Cree que la piel de cada cliente es única, y su meta es que cada cliente se sienta cómodo, seguro y bien atendido en cada paso.",
+    ],
+    focus: ["Tratamientos con láser", "Peelings químicos", "Faciales", "Sesiones de Emsculpt Neo y Exion"],
   },
 };
 
