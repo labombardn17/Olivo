@@ -88,3 +88,9 @@
 @media (max-width: 47.98rem) {
   [data-dandy-root], iframe[src*="getdandy"] { bottom: calc(5.5rem + env(safe-area-inset-bottom)) !important; }
 }
+
+/* Booking popup open: the chat launcher and the Text, Call, Book bar step aside. */
+html[data-booking="open"] { overflow: hidden; }
+html[data-booking="open"] [data-dandy-root]:not([data-booking-popup]),
+html[data-booking="open"] iframe[src*="getdandy"],
+html[data-booking="open"] [data-textnow] { display: none !important; }

@@ -29,7 +29,7 @@ export function TextNow({ lang = "en" }: { lang?: Lang }) {
   const cls = show ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0 pointer-events-none";
   const book = href(lang, site.booking);
   return (
-    <aside aria-label={t.label}>
+    <aside aria-label={t.label} data-textnow="">
       <div className={`fixed bottom-6 left-6 z-[75] hidden md:flex items-center gap-2 rounded-full text-now p-1.5 transition-all duration-300 ${cls}`} aria-hidden={!show}>
         <a href={site.sms(t.body)} className="btn btn-solid btn-sm" tabIndex={show ? 0 : -1}><Chat className="h-4 w-4" />{t.text}</a>
         <a href={site.phoneTel} className="btn btn-solid btn-sm" tabIndex={show ? 0 : -1}><Phone />{t.call}</a>

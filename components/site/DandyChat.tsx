@@ -26,7 +26,7 @@ export function DandyChat() {
       // Lift the widget above the Text, Call, Book bar on phones: tag every
       // fixed-position element the widget adds (it may sit inside a static
       // wrapper or an open shadow root), rescanning as the widget builds itself.
-      const ours = (el: Element) => Boolean(el.closest("[data-concept]"));
+      const ours = (el: Element) => Boolean(el.closest("[data-concept], [data-booking-popup]"));
       const phone = () => window.matchMedia("(max-width: 47.98rem)").matches;
       const lift = "calc(5.5rem + env(safe-area-inset-bottom))";
       const tag = (el: Element, insideFixed = false) => {
