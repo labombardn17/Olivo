@@ -4,10 +4,10 @@ import { ui, type Lang } from "@/content/ui";
 import { legalEs } from "@/content/es/legal";
 
 const pagesEn = {
-  privacy: { title: "Privacy policy", updated: "September 2026", sections: [
-    ["What we collect", ["When you book through Vagaro, text or call the clinic, or take the treatment quiz, we may receive your name, contact details, and the treatments you are interested in. The quiz stores nothing on our servers; your answers stay in your browser session.", "Clinical information you share with the practice is handled as medical information under applicable law and is kept separately from website analytics."]],
+  privacy: { title: "Privacy policy", updated: "December 2026", sections: [
+    ["What we collect", ["When you book through Vagaro, text or call the clinic, or take the treatment quiz, we may receive your name, contact details, and the treatments you are interested in. The quiz stores nothing on our servers; your answers stay in your browser session.", "Clinical information you share with the practice is handled as medical information under applicable law."]],
     ["How we use it", ["To respond to you, schedule and confirm visits, send appointment reminders you have agreed to, and improve the site. We do not sell personal information."]],
-    ["Third parties", ["Vagaro (booking), Cherry (financing), RepeatMD (memberships), Google (maps and analytics) each have their own privacy policies. Links to them are provided where they are used."]],
+    ["Third parties", ["Vagaro (booking), GetDandy (website chat), Cherry (financing), RepeatMD (memberships), and Google (maps links) each have their own privacy policies.", "GetDandy runs the chat on this site and receives the page you are viewing and any details you enter in the chat."]],
     ["Your choices", ["You can ask us to correct or delete contact information we hold for marketing by calling 872-315-3481. Text STOP to any clinic text message to stop receiving texts."]],
   ]},
   terms: { title: "Terms of use", updated: "September 2026", sections: [

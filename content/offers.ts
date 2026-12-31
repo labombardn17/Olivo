@@ -11,7 +11,6 @@ export const specials = {
   items: [
     { name: "This month's featured treatment", line: "Ask about the current featured device treatment when you book." },
     { name: "New patient consultation", line: "A consultation with the clinical team to build a written plan." },
-    { name: "Membership month", line: "Join Skin Club or the body clubs and your first month's credit applies to your next visit." },
   ],
 };
 

@@ -16,7 +16,6 @@ export const specialsEs: typeof specials = {
   items: [
     { name: "Tratamiento destacado del mes", line: "Pregunte por el tratamiento con dispositivo destacado de este mes cuando reserve." },
     { name: "Consulta para pacientes nuevos", line: "Una consulta con el equipo clínico para elaborar un plan por escrito." },
-    { name: "Mes de membresía", line: "Únase a Skin Club o a los clubes corporales y el crédito de su primer mes se aplica a su próxima visita." },
   ],
 };
 

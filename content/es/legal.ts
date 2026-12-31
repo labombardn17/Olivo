@@ -10,10 +10,10 @@ export interface LegalPageEs {
 }
 
 export const legalEs: Record<LegalKind, LegalPageEs> = {
-  privacy: { title: "Política de privacidad", updated: "septiembre de 2026", sections: [
-    ["Qué recopilamos", ["Cuando reserva a través de Vagaro, escribe o llama a la clínica, o responde el cuestionario de tratamientos, podemos recibir su nombre, sus datos de contacto y los tratamientos que le interesan. El cuestionario no guarda nada en nuestros servidores; sus respuestas permanecen en la sesión de su navegador.", "La información clínica que comparte con la práctica se maneja como información médica conforme a la ley aplicable y se mantiene separada de las analíticas del sitio web."]],
+  privacy: { title: "Política de privacidad", updated: "diciembre de 2026", sections: [
+    ["Qué recopilamos", ["Cuando reserva a través de Vagaro, escribe o llama a la clínica, o responde el cuestionario de tratamientos, podemos recibir su nombre, sus datos de contacto y los tratamientos que le interesan. El cuestionario no guarda nada en nuestros servidores; sus respuestas permanecen en la sesión de su navegador.", "La información clínica que comparte con la práctica se maneja como información médica conforme a la ley aplicable."]],
     ["Cómo la usamos", ["Para responderle, programar y confirmar visitas, enviar los recordatorios de cita que usted haya aceptado y mejorar el sitio. No vendemos información personal."]],
-    ["Terceros", ["Vagaro (reservas), Cherry (financiamiento), RepeatMD (membresías) y Google (mapas y analíticas) tienen cada uno su propia política de privacidad. Los enlaces a ellas se incluyen donde se utilizan."]],
+    ["Terceros", ["Vagaro (reservas), GetDandy (chat del sitio web), Cherry (financiamiento), RepeatMD (membresías) y Google (enlaces a mapas) tienen cada uno su propia política de privacidad.", "GetDandy opera el chat de este sitio y recibe la página que usted está viendo y los datos que escriba en el chat."]],
     ["Sus opciones", ["Puede pedirnos que corrijamos o eliminemos la información de contacto que conservamos con fines de marketing llamando al 872-315-3481. Responda STOP a cualquier mensaje de texto de la clínica para dejar de recibir mensajes."]],
   ]},
   terms: { title: "Términos de uso", updated: "septiembre de 2026", sections: [
