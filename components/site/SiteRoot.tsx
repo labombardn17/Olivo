@@ -1,4 +1,4 @@
-import { Cormorant_Garamond, Figtree } from "next/font/google";
+import localFont from "next/font/local";
 import type { ReactNode } from "react";
 import type { Lang } from "@/content/ui";
 import { RootShell } from "@/components/shell/RootShell";
@@ -8,8 +8,17 @@ import { JsonLd } from "@/components/site/JsonLd";
 import { SiteFrame } from "@/components/site/SiteFrame";
 import { medicalBusiness, physician } from "@/lib/schema";
 
-const cormorant = Cormorant_Garamond({ subsets: ["latin"], display: "swap", preload: true, weight: ["400", "500", "600"], style: ["normal", "italic"], variable: "--font-cormorant" });
-const figtree = Figtree({ subsets: ["latin"], display: "swap", preload: true, variable: "--font-figtree" });
+// Fonts ship with the site, so a build never depends on Google Fonts. Both are under the SIL Open Font License (see fonts/).
+const cormorant = localFont({
+  src: [
+    { path: "../../fonts/cormorant-normal.woff2", weight: "400 600", style: "normal" },
+    { path: "../../fonts/cormorant-italic.woff2", weight: "400 600", style: "italic" },
+  ],
+  display: "swap",
+  adjustFontFallback: "Times New Roman",
+  variable: "--font-cormorant",
+});
+const figtree = localFont({ src: "../../fonts/figtree-normal.woff2", weight: "300 900", display: "swap", variable: "--font-figtree" });
 
 /** Root layout body for the public site in one language: fonts, schema, header, main, footer, text bar. */
 export function SiteRoot({ lang, children }: { lang: Lang; children: ReactNode }) {
