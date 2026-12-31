@@ -8,11 +8,10 @@ import { SectionHead } from "@/components/site/Blocks";
 import { categories, site } from "@/content/site";
 import { flagship } from "@/content/services";
 import { doctor } from "@/content/clinic";
-import { testimonials, ratingVerify } from "@/content/testimonials";
+import { testimonials } from "@/content/testimonials";
 import { ui, type Lang } from "@/content/ui";
 import { href } from "@/lib/i18n";
 import { doctorFor, localizeCategory, localizeService, testimonialsNoteFor } from "@/lib/localize";
-import { Verify } from "@/lib/verify";
 import { Arrow, Stars } from "@/components/functional/Icons";
 
 type P = { lang?: Lang };
@@ -78,7 +77,7 @@ export function Technology({ lang = "en" }: P) {
         <Reveal>
           <p className="kicker">{t.techKicker}</p>
           <h2 id="tech-title" className="section-title mt-3 balance">{t.techTitle}</h2>
-          <p className="section-sub mt-4">{t.techSub}<Verify note="'chose it, trained on it, and uses it': clinic to confirm" /></p>
+          <p className="section-sub mt-4">{t.techSub}</p>
           <Link href={href(lang, "/quiz")} className="btn btn-outline mt-8">{t.techCta}</Link>
         </Reveal>
         <Stagger as="ol" className="grid gap-3 sm:grid-cols-2" amount={0.05}>
@@ -103,8 +102,8 @@ export function DoctorBlock({ lang = "en" }: P) {
           <h2 id="doctor-title" className="section-title mt-3">{t.doctorTitle}</h2>
           <p className="mt-2 text-[1.0625rem] text-ink-2">{doctor.name}. {t.doctorRole}.</p>
           <blockquote className="font-display mt-6 text-[2rem] italic leading-tight">&ldquo;{t.quote}&rdquo;</blockquote>
-          <p className="mt-6 leading-relaxed text-ink-2">{t.doctorBio}<Verify note={doctor.bioVerify} /></p>
-          <ul className="mt-6 space-y-1.5 text-[0.9375rem]">{d.credentials.map((c) => <li key={c}>{c}</li>)}<li>{d.boardLine}<Verify note={doctor.boardVerify} /></li></ul>
+          <p className="mt-6 leading-relaxed text-ink-2">{t.doctorBio}</p>
+          <ul className="mt-6 space-y-1.5 text-[0.9375rem]">{d.credentials.map((c) => <li key={c}>{c}</li>)}</ul>
           <div className="mt-8 flex flex-wrap gap-3"><Link href={href(lang, "/team/jacqueline-olivo-md")} className="btn btn-outline">{t.doctorCta}</Link><Link href={href(lang, "/team")} className="link-arrow">{t.teamCta} <Arrow /></Link></div>
         </Reveal>
       </div>
@@ -140,7 +139,7 @@ export function Testimonials({ lang = "en" }: P) {
             <li key={x.name} className="card flex h-full flex-col p-7"><Stars label="Five stars" /><p className="mt-4 flex-1 font-display text-[1.25rem] leading-snug" lang="en">&ldquo;{x.text}&rdquo;</p><div className="mt-6 flex items-center justify-between border-t border-rule pt-4 text-[0.875rem]"><span className="font-semibold">{x.name}</span><span className="text-ink-2">{t.via} {x.source}</span></div></li>
           ))}
         </Stagger>
-        <p className="mt-6 text-center text-[0.8125rem] text-ink-2">{testimonialsNoteFor(lang)}<Verify note={ratingVerify} /></p>
+        <p className="mt-6 text-center text-[0.8125rem] text-ink-2">{testimonialsNoteFor(lang)}</p>
         <p className="mt-4 text-center"><a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="link-arrow">{t.reviewsGoogle} <Arrow /></a></p>
       </div>
     </section>

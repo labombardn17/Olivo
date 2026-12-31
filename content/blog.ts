@@ -28,8 +28,7 @@ const postsBase: Post[] = [
       ] },
     ],
     related: ["hydrafacial", "pca-chemical-peels", "opus-plasma"],
-    seo: { title: "When Moisturizer Is Not Enough | Olivo Med Spa", description: "How skin changes with age and when a facial, peel, or resurfacing makes more sense than another product. From the team at Olivo Med Spa, Logan Square, Chicago." },
-    verify: ["Turnover cycle length and slowing with age: physician to approve", "Downtime ranges for peels and resurfacing: physician to approve"],
+    seo: { title: "When Moisturizer Is Not Enough | Olivo Med Spa", description: "How skin changes with age and when a facial, peel, or resurfacing makes more sense than another product. From the team at Olivo Med Spa, Logan Square, Chicago." }
   },
   {
     slug: "wrinkle-relaxers-explained",
@@ -55,8 +54,7 @@ const postsBase: Post[] = [
       ] },
     ],
     related: ["botox-and-xeomin", "dermal-fillers", "emface"],
-    seo: { title: "Wrinkle Relaxers Explained | Olivo Med Spa", description: "How Botox Cosmetic and Xeomin work, what a first visit involves, and how often people return. Dr. Olivo's physician-led clinic in Logan Square, Chicago." },
-    verify: ["'Typically every three to four months' interval: physician to approve", "Onset in a few days and full effect at about two weeks: physician to approve", "Xeomin accessory protein statement: confirm against Merz labeling", "Aftercare instructions: physician to approve"],
+    seo: { title: "Wrinkle Relaxers Explained | Olivo Med Spa", description: "How Botox Cosmetic and Xeomin work, what a first visit involves, and how often people return. Dr. Olivo's physician-led clinic in Logan Square, Chicago." }
   },
   {
     slug: "emsculpt-neo-what-to-expect",
@@ -81,8 +79,7 @@ const postsBase: Post[] = [
       ] },
     ],
     related: ["emsculpt-neo", "exion-body", "emsella"],
-    seo: { title: "Emsculpt Neo: What to Expect | Olivo Med Spa", description: "What a first Emsculpt Neo session is like at Olivo Med Spa in Logan Square, Chicago: preparation, what it feels like, aftercare, and how a series is planned." },
-    verify: ["Contraindications named (metal implants, pregnancy): confirm against BTL guidance", "Four sessions five to ten days apart: confirm BTL protocol", "Tapping phase description: confirm against BTL device description"],
+    seo: { title: "Emsculpt Neo: What to Expect | Olivo Med Spa", description: "What a first Emsculpt Neo session is like at Olivo Med Spa in Logan Square, Chicago: preparation, what it feels like, aftercare, and how a series is planned." }
   },
   {
     slug: "sweating-through-shirts-miradry-vs-other-options",
@@ -106,8 +103,7 @@ const postsBase: Post[] = [
       ] },
     ],
     related: ["miradry", "botox-and-xeomin"],
-    seo: { title: "Miradry vs. Other Sweat Options | Olivo Med Spa", description: "Clinical-strength antiperspirant, injections, and Miradry compared in plain terms by the physician-led team at Olivo Med Spa in Logan Square, Chicago." },
-    verify: ["Aluminum salt mechanism and nighttime application: physician to approve", "Duration of injection effect for sweating: physician to approve", "Miradry procedure length, numbing, and recovery: confirm with Miradry materials", "Injection side effects for sweating: physician to approve", "Glands do not regenerate: confirm with Miradry materials"],
+    seo: { title: "Miradry vs. Other Sweat Options | Olivo Med Spa", description: "Clinical-strength antiperspirant, injections, and Miradry compared in plain terms by the physician-led team at Olivo Med Spa in Logan Square, Chicago." }
   },
   {
     slug: "hydrafacial-for-acne-prone-skin",
@@ -132,8 +128,7 @@ const postsBase: Post[] = [
       ] },
     ],
     related: ["hydrafacial", "pca-chemical-peels", "laser-genesis"],
-    seo: { title: "Hydrafacial for Acne-Prone Skin | Olivo Med Spa", description: "Why Hydrafacial suits acne-prone skin, what the treatment does, and what to avoid the week before. From the team at Olivo Med Spa in Logan Square, Chicago." },
-    verify: ["Pre-treatment hold on retinoids and acids, and isotretinoin caution: physician to approve", "Stripped skin producing more oil: physician to approve general statement", "Post-treatment restart of actives: physician to approve", "Hydrafacial duration and comfort statement: physician to approve"],
+    seo: { title: "Hydrafacial for Acne-Prone Skin | Olivo Med Spa", description: "Why Hydrafacial suits acne-prone skin, what the treatment does, and what to avoid the week before. From the team at Olivo Med Spa in Logan Square, Chicago." }
   },
   {
     slug: "a-first-visit-to-olivo",
@@ -158,8 +153,7 @@ const postsBase: Post[] = [
       ] },
     ],
     related: ["hydrafacial", "botox-and-xeomin", "emsculpt-neo"],
-    seo: { title: "A First Visit to Olivo Med Spa | Olivo Med Spa", description: "What to expect at a first visit to Olivo Med Spa in Logan Square, Chicago: Vagaro booking, hours, parking, the consultation, and Cherry financing." },
-    verify: ["Street parking availability: client to confirm", "74 Fullerton bus stop location: confirm", "Kennedy Fullerton exit routing: confirm", "Membership terms: to be supplied by the clinic"],
+    seo: { title: "A First Visit to Olivo Med Spa | Olivo Med Spa", description: "What to expect at a first visit to Olivo Med Spa in Logan Square, Chicago: Vagaro booking, hours, parking, the consultation, and Cherry financing." }
   },
 ];
 

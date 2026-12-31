@@ -3,8 +3,7 @@ import Link from "next/link";
 import type { ConceptKey } from "@/content/copy";
 import { ConceptShell } from "@/components/shared/ConceptShell";
 import { Placeholder } from "@/components/shared/Placeholder";
-import { clinic, devices, downtimeVerify, faq, proof, cta } from "@/content/olivo";
-import { Verify } from "@/lib/verify";
+import { clinic, devices, faq, proof, cta } from "@/content/olivo";
 import { SiteHeader } from "./SiteHeader";
 import { FinalCta } from "./FinalCta";
 import { FloatingCta } from "./FloatingCta";
@@ -35,7 +34,7 @@ export function ServicePage({ concept, wordmark }: { concept: ConceptKey; wordma
                   <div key={k}><dt className="text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-ink-2">{k}</dt><dd className="mt-1 font-semibold">{v}</dd></div>
                 ))}
               </dl>
-              <p className="mt-3 text-[0.8125rem] text-ink-2">Downtime is a qualitative guide; candidacy and expectations are set at consultation.<Verify note={downtimeVerify} /></p>
+              <p className="mt-3 text-[0.8125rem] text-ink-2">Downtime is a qualitative guide; candidacy and expectations are set at consultation.</p>
             </div>
             <Placeholder shot="room-1" className="img-frame aspect-[4/5] sm:aspect-[4/3] shadow-[var(--shadow-card-hover)]" sizes="(min-width: 64rem) 50vw, 100vw" priority />
           </div>
@@ -49,14 +48,14 @@ export function ServicePage({ concept, wordmark }: { concept: ConceptKey; wordma
                   <li key={t} className="flex gap-4"><span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent-fill text-[0.8125rem] font-semibold text-accent-ink">{i + 1}</span><div><p className="font-semibold">{t}</p><p className="text-[0.9375rem] text-ink-2">{l}</p></div></li>
                 ))}
               </ol>
-              <p className="mt-4 text-[0.8125rem] text-ink-2"><Verify note="Process steps describe a typical visit; clinic to confirm" />Individual results vary.</p>
+              <p className="mt-4 text-[0.8125rem] text-ink-2">Individual results vary.</p>
             </div>
             <div className="card p-8">
               <h2 className="font-display text-[1.5rem]">Good candidates</h2>
               <ul className="mt-5 space-y-3 text-[0.9375rem]">
                 {["Adults looking for a non-surgical option", "People who can commit to the session schedule in the plan", "Anyone cleared at consultation"].map((x) => <li key={x} className="flex items-start gap-3"><Check className="mt-1 h-4 w-4 shrink-0 text-accent-text" />{x}</li>)}
               </ul>
-              <p className="mt-4 text-[0.8125rem] text-ink-2">Candidacy is decided at consultation.<Verify note="Candidacy language: clinic and counsel to confirm" /></p>
+              <p className="mt-4 text-[0.8125rem] text-ink-2">Candidacy is decided at consultation.</p>
               <a href={clinic.booking} target="_blank" rel="noopener noreferrer" className="btn btn-primary mt-8 w-full">{cta.primary}</a>
             </div>
           </div>
@@ -76,7 +75,7 @@ export function ServicePage({ concept, wordmark }: { concept: ConceptKey; wordma
             <h2 id="faq2-title" className="section-title text-center">Questions</h2>
             <div className="mt-10 divide-y divide-rule border-y border-rule">
               {faq.slice(0, 3).map((f) => (
-                <details key={f.q} className="faq py-4"><summary className="flex items-center justify-between gap-4 text-[1.0625rem] font-semibold">{f.q}<span className="faq-plus text-[1.5rem] font-light text-accent-text" aria-hidden="true">+</span></summary><p className="mt-3 max-w-[60ch] leading-relaxed text-ink-2">{f.a}{f.verify && <Verify note={f.verify} />}</p></details>
+                <details key={f.q} className="faq py-4"><summary className="flex items-center justify-between gap-4 text-[1.0625rem] font-semibold">{f.q}<span className="faq-plus text-[1.5rem] font-light text-accent-text" aria-hidden="true">+</span></summary><p className="mt-3 max-w-[60ch] leading-relaxed text-ink-2">{f.a}</p></details>
               ))}
             </div>
           </div>

@@ -2,7 +2,6 @@ import { Crumbs } from "./Blocks";
 import { site } from "@/content/site";
 import { ui, type Lang } from "@/content/ui";
 import { legalEs } from "@/content/es/legal";
-import { Verify } from "@/lib/verify";
 
 const pagesEn = {
   privacy: { title: "Privacy policy", updated: "September 2026", sections: [
@@ -47,7 +46,7 @@ export function LegalPage({ kind, lang = "en" }: { kind: LegalKind; lang?: Lang 
       <div className="container-x mx-auto max-w-3xl">
         <Crumbs lang={lang} items={[{ name: t.blocks.home, href: "/" }, { name: p.title }]} />
         <h1 className="section-title mt-8">{p.title}</h1>
-        <p className="mt-3 text-[0.9375rem] text-ink-2">{site.legalName}. {t.pages.legal.updated(p.updated)}<Verify note="Legal pages: counsel to review before launch" /></p>
+        <p className="mt-3 text-[0.9375rem] text-ink-2">{site.legalName}. {t.pages.legal.updated(p.updated)}</p>
         <div className="prose mt-8">
           {p.sections.map(([h, ps]) => (<div key={h}><h2>{h}</h2>{ps.map((x) => <p key={x}>{x}</p>)}</div>))}
         </div>

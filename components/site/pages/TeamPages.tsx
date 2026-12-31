@@ -12,7 +12,6 @@ import { Crumbs, CtaBand } from "@/components/site/Blocks";
 import { JsonLd } from "@/components/site/JsonLd";
 import { breadcrumbs, physician } from "@/lib/schema";
 import { buildMeta } from "@/lib/meta";
-import { Verify } from "@/lib/verify";
 import { Arrow, Check } from "@/components/functional/Icons";
 
 export const teamMeta = (lang: Lang) => buildMeta(lang === "es"
@@ -65,10 +64,10 @@ export function MemberPage({ slug, lang }: { slug: string; lang: Lang }) {
           <h1 className="display-xl mt-3 balance">{m.name}</h1>
           {isDoctor && <blockquote className="font-display mt-5 text-[1.9rem] italic leading-tight">&ldquo;{t.home.quote}&rdquo;</blockquote>}
           <div className="prose">{m.bio.map((x) => <p key={x.slice(0, 30)}>{x}</p>)}</div>
-          {isDoctor && <ul className="mt-6 space-y-1.5 text-[0.9375rem]">{d.credentials.map((c) => <li key={c}>{c}</li>)}<li>{d.boardLine}<Verify note={doctor.boardVerify} /></li></ul>}
+          {isDoctor && <ul className="mt-6 space-y-1.5 text-[0.9375rem]">{d.credentials.map((c) => <li key={c}>{c}</li>)}</ul>}
           <p className="kicker mt-8">{p.focus}</p>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">{m.focus.map((f) => (<li key={f} className="flex items-start gap-3 text-[0.9375rem]"><Check className="mt-1 h-4 w-4 shrink-0 text-accent-text" />{f}</li>))}</ul>
-          <Verify note={m.verify} />
+          
           <div className="mt-8 flex flex-wrap gap-3"><a href={L(site.booking)} className="btn btn-primary">{p.bookWith}</a><Link href={L("/team")} className="btn btn-outline">{p.all}</Link></div>
         </div>
       </div></section>

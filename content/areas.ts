@@ -2,8 +2,6 @@
 // near Fullerton and Rockwell. See docs/CONTENT-RULES.md before editing.
 import type { Area } from "./types";
 
-const TRAVEL_VERIFY = "Travel time to 2550 W. Fullerton Ave: confirm with a map check at typical hours";
-
 export const areas: Area[] = [
   {
     slug: "logan-square",
@@ -16,8 +14,7 @@ export const areas: Area[] = [
     ],
     notes: ["Walkable from the boulevards, Palmer Square, and the Milwaukee Avenue corridor", "Street parking on Fullerton and nearby side streets", "Neighbors often book maintenance visits on the way home from work"],
     popular: ["hydrafacial", "botox-and-xeomin", "emsculpt-neo", "laser-hair-removal"],
-    seo: { title: "Med Spa in Logan Square, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led med spa on Fullerton Ave in Logan Square, Chicago, open since 2013. Injectables, Emsculpt Neo, lasers, and facials." },
-    verify: ["Walking and bus travel times within Logan Square: confirm", "Parking note: client to confirm", "74 Fullerton bus stop proximity: confirm"],
+    seo: { title: "Med Spa in Logan Square, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led med spa on Fullerton Ave in Logan Square, Chicago, open since 2013. Injectables, Emsculpt Neo, lasers, and facials." }
   },
   {
     slug: "bucktown",
@@ -30,8 +27,7 @@ export const areas: Area[] = [
     ],
     notes: ["A short drive or one bus up Fullerton", "Popular for lunchtime injectable visits", "Emsculpt Neo series are easy to keep on a five-to-ten-day rhythm from this close"],
     popular: ["botox-and-xeomin", "hydrafacial", "emsculpt-neo", "dermal-fillers"],
-    seo: { title: "Med Spa near Bucktown, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led clinic minutes from Bucktown on Fullerton Ave in Logan Square, Chicago. Injectables, Emsculpt Neo, facials, and lasers." },
-    verify: [TRAVEL_VERIFY, "Blue Line stop count from Damen to California: confirm"],
+    seo: { title: "Med Spa near Bucktown, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led clinic minutes from Bucktown on Fullerton Ave in Logan Square, Chicago. Injectables, Emsculpt Neo, facials, and lasers." }
   },
   {
     slug: "wicker-park",
@@ -44,8 +40,7 @@ export const areas: Area[] = [
     ],
     notes: ["One Blue Line ride, no transfer", "Well-informed patients who want a doctor's opinion, not a menu", "Resurfacing timed around weekends is common"],
     popular: ["dermal-fillers", "opus-plasma", "exion-rf-microneedling", "hydrafacial"],
-    seo: { title: "Med Spa near Wicker Park, Chicago | Olivo Med Spa", description: "Olivo Med Spa serves Wicker Park from Logan Square, one Blue Line ride up Milwaukee Ave. Physician-led injectables, Opus Plasma, and facials in Chicago." },
-    verify: [TRAVEL_VERIFY],
+    seo: { title: "Med Spa near Wicker Park, Chicago | Olivo Med Spa", description: "Olivo Med Spa serves Wicker Park from Logan Square, one Blue Line ride up Milwaukee Ave. Physician-led injectables, Opus Plasma, and facials in Chicago." }
   },
   {
     slug: "lincoln-park",
@@ -58,8 +53,7 @@ export const areas: Area[] = [
     ],
     notes: ["One street, no turns, from most of the neighborhood", "Parking is simpler than downtown or Clybourn", "Medical and aesthetic care in one physician-led practice"],
     popular: ["botox-and-xeomin", "emface", "co2-fractional-laser", "hormone-therapy"],
-    seo: { title: "Med Spa near Lincoln Park, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led med spa a drive west on Fullerton from Lincoln Park to Logan Square, Chicago. Injectables, Emface, lasers, and medical care." },
-    verify: [TRAVEL_VERIFY, "North side of Fullerton: confirm building side"],
+    seo: { title: "Med Spa near Lincoln Park, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led med spa a drive west on Fullerton from Lincoln Park to Logan Square, Chicago. Injectables, Emface, lasers, and medical care." }
   },
   {
     slug: "avondale",
@@ -72,8 +66,7 @@ export const areas: Area[] = [
     ],
     notes: ["Closest of the northern neighborhoods by car", "Long-standing patients from the Polish and Latino communities", "Laser and removal treatments are frequent bookings"],
     popular: ["laser-hair-removal", "tattoo-removal", "ipl-photofacial", "emsella"],
-    seo: { title: "Med Spa near Avondale, Chicago | Olivo Med Spa", description: "Avondale residents reach Olivo Med Spa in a few minutes down California to Fullerton Ave in Logan Square, Chicago. Physician-led lasers and injectables." },
-    verify: [TRAVEL_VERIFY, "Spanish spoken at the clinic: client to confirm", "Blue Line stop count from Belmont to California: confirm"],
+    seo: { title: "Med Spa near Avondale, Chicago | Olivo Med Spa", description: "Avondale residents reach Olivo Med Spa in a few minutes down California to Fullerton Ave in Logan Square, Chicago. Physician-led lasers and injectables." }
   },
   {
     slug: "humboldt-park",
@@ -86,8 +79,7 @@ export const areas: Area[] = [
     ],
     notes: ["A straight shot up California or Kedzie", "Skin treatments selected with darker skin tones in mind", "Medical weight management and IV therapy alongside aesthetics"],
     popular: ["glp-1-weight-management", "pca-chemical-peels", "emsculpt-neo", "iv-therapy"],
-    seo: { title: "Med Spa near Humboldt Park, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led clinic minutes from Humboldt Park on Fullerton Ave in Logan Square, Chicago. Facials, body contouring, and weight care." },
-    verify: [TRAVEL_VERIFY, "Spanish spoken at the clinic: client to confirm"],
+    seo: { title: "Med Spa near Humboldt Park, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led clinic minutes from Humboldt Park on Fullerton Ave in Logan Square, Chicago. Facials, body contouring, and weight care." }
   },
   {
     slug: "ukrainian-village",
@@ -100,8 +92,7 @@ export const areas: Area[] = [
     ],
     notes: ["A straight drive north on Western or Damen", "Subtle, conservative injectables are the usual ask", "Miradry consultations often begin here"],
     popular: ["botox-and-xeomin", "revanesse-versa", "miradry", "laser-genesis"],
-    seo: { title: "Med Spa near Ukrainian Village, Chicago | Olivo Med Spa", description: "Olivo Med Spa serves Ukrainian Village from Logan Square, a short drive north on Western. Physician-led injectables, skin care, and Miradry in Chicago." },
-    verify: [TRAVEL_VERIFY],
+    seo: { title: "Med Spa near Ukrainian Village, Chicago | Olivo Med Spa", description: "Olivo Med Spa serves Ukrainian Village from Logan Square, a short drive north on Western. Physician-led injectables, skin care, and Miradry in Chicago." }
   },
   {
     slug: "roscoe-village",
@@ -114,8 +105,7 @@ export const areas: Area[] = [
     ],
     notes: ["Straight south on Western, then two blocks west", "Postpartum core and pelvic floor plans are common", "Membership rhythm suits busy family calendars"],
     popular: ["emsculpt-neo", "emsella", "laser-hair-removal", "hydrafacial"],
-    seo: { title: "Med Spa near Roscoe Village, Chicago | Olivo Med Spa", description: "Roscoe Village residents reach Olivo Med Spa in Logan Square by a short drive down Western. Physician-led Emsculpt Neo, Emsella, lasers, and facials." },
-    verify: [TRAVEL_VERIFY],
+    seo: { title: "Med Spa near Roscoe Village, Chicago | Olivo Med Spa", description: "Roscoe Village residents reach Olivo Med Spa in Logan Square by a short drive down Western. Physician-led Emsculpt Neo, Emsella, lasers, and facials." }
   },
   {
     slug: "irving-park",
@@ -128,8 +118,7 @@ export const areas: Area[] = [
     ],
     notes: ["Kennedy or Milwaukee by car, one Blue Line ride otherwise", "Medical services are a frequent reason to visit", "Resurfacing is often scheduled for fall and winter"],
     popular: ["hormone-therapy", "ipl-photofacial", "co2-fractional-laser", "glp-1-weight-management"],
-    seo: { title: "Med Spa near Irving Park, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led med spa in Logan Square, a trip from Irving Park by the Kennedy or the Blue Line. Medical and aesthetic care in Chicago." },
-    verify: [TRAVEL_VERIFY, "Kennedy Fullerton exit routing: confirm"],
+    seo: { title: "Med Spa near Irving Park, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led med spa in Logan Square, a trip from Irving Park by the Kennedy or the Blue Line. Medical and aesthetic care in Chicago." }
   },
   {
     slug: "old-town",
@@ -142,8 +131,7 @@ export const areas: Area[] = [
     ],
     notes: ["A direct westbound drive on Armitage, North, or Fullerton", "Whole-face plans staged over several visits", "Weekday evening appointments until 7 PM are popular"],
     popular: ["dermal-fillers", "emface", "botox-and-xeomin", "exion-rf-microneedling"],
-    seo: { title: "Med Spa near Old Town, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led med spa in Logan Square, a direct drive west from Old Town along Armitage. Injectables, Emface, and resurfacing in Chicago." },
-    verify: [TRAVEL_VERIFY, "74 Fullerton bus route from Halsted and Clark: confirm"],
+    seo: { title: "Med Spa near Old Town, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-led med spa in Logan Square, a direct drive west from Old Town along Armitage. Injectables, Emface, and resurfacing in Chicago." }
   },
   {
     slug: "lakeview",
@@ -156,8 +144,7 @@ export const areas: Area[] = [
     ],
     notes: ["Diversey or Belmont west, then Western south to Fullerton", "Chin and jawline treatments are a frequent ask", "Skin Club members often pair a facial with an injectable visit"],
     popular: ["laser-hair-removal", "kybella", "diamondglow", "exion-face"],
-    seo: { title: "Med Spa near Lakeview, Chicago | Olivo Med Spa", description: "Olivo Med Spa serves Lakeview from Logan Square, a cross-town drive along Diversey to Western. Physician-led lasers, Kybella, and facials in Chicago." },
-    verify: [TRAVEL_VERIFY, "Physician-led versus licensee wording: client to confirm as in clinic.ts"],
+    seo: { title: "Med Spa near Lakeview, Chicago | Olivo Med Spa", description: "Olivo Med Spa serves Lakeview from Logan Square, a cross-town drive along Diversey to Western. Physician-led lasers, Kybella, and facials in Chicago." }
   },
   {
     slug: "river-north",
@@ -170,7 +157,6 @@ export const areas: Area[] = [
     ],
     notes: ["Kennedy to Fullerton by car, Blue Line without a transfer", "Device treatments that benefit from a full platform on site", "Evening and Saturday hours fit downtown schedules"],
     popular: ["emsculpt-neo", "emface", "miradry", "botox-and-xeomin"],
-    seo: { title: "Med Spa near River North, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-owned med spa in Logan Square, one Blue Line ride from River North. Emsculpt Neo, Emface, Miradry, and injectables in Chicago." },
-    verify: [TRAVEL_VERIFY, "Pricing comparison to downtown: client to confirm or remove"],
+    seo: { title: "Med Spa near River North, Chicago | Olivo Med Spa", description: "Olivo Med Spa is a physician-owned med spa in Logan Square, one Blue Line ride from River North. Emsculpt Neo, Emface, Miradry, and injectables in Chicago." }
   },
 ];

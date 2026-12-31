@@ -5,13 +5,12 @@ import { Stagger } from "@/components/site/Motion";
 import { Crumbs, CtaBand, SectionHead } from "@/components/site/Blocks";
 import { DeviceMarquee, ProofStrip } from "@/components/site/home/HomeSections";
 import { teamMembers } from "@/content/team";
-import { firstVisit, firstVisitVerify } from "@/content/clinic";
+import { firstVisit } from "@/content/clinic";
 import { site } from "@/content/site";
 import { ui, type Lang } from "@/content/ui";
 import { href } from "@/lib/i18n";
 import { localizeMember, patientsFor } from "@/lib/localize";
 import { buildMeta } from "@/lib/meta";
-import { Verify } from "@/lib/verify";
 import { Arrow } from "@/components/functional/Icons";
 
 export const aboutMeta = (lang: Lang) => buildMeta(lang === "es"
@@ -31,8 +30,8 @@ export function AboutPage({ lang }: { lang: Lang }) {
       <DeviceMarquee lang={lang} />
       <ProofStrip lang={lang} />
       <section className="bg-ground-2 py-20 md:py-28"><div className="container-x grid gap-12 lg:grid-cols-2 lg:gap-20">
-        <Reveal><p className="kicker">{a.howKicker}</p><h2 className="section-title mt-3 balance">{a.howTitle}</h2><div className="prose">{a.how.map((x, i) => <p key={i}>{x}{i === 2 && <Verify note="Who performs which treatments: clinic to confirm" />}</p>)}</div></Reveal>
-        <Reveal delay={0.1}><h2 className="section-title">{a.firstVisit}</h2><ol className="mt-8 space-y-5">{steps.map((s, i) => (<li key={s.step} className="flex gap-4"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-fill font-display text-[1.1rem] text-accent-ink">{i + 1}</span><div><p className="font-semibold">{s.step}</p><p className="text-[0.9375rem] text-ink-2">{s.line}</p></div></li>))}</ol><p className="mt-4 text-[0.8125rem] text-ink-2"><Verify note={firstVisitVerify} />{t.blocks.resultsVary}</p></Reveal>
+        <Reveal><p className="kicker">{a.howKicker}</p><h2 className="section-title mt-3 balance">{a.howTitle}</h2><div className="prose">{a.how.map((x, i) => <p key={i}>{x}</p>)}</div></Reveal>
+        <Reveal delay={0.1}><h2 className="section-title">{a.firstVisit}</h2><ol className="mt-8 space-y-5">{steps.map((s, i) => (<li key={s.step} className="flex gap-4"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-fill font-display text-[1.1rem] text-accent-ink">{i + 1}</span><div><p className="font-semibold">{s.step}</p><p className="text-[0.9375rem] text-ink-2">{s.line}</p></div></li>))}</ol><p className="mt-4 text-[0.8125rem] text-ink-2">{t.blocks.resultsVary}</p></Reveal>
       </div></section>
       <section className="py-20 md:py-28"><div className="container-x">
         <SectionHead kicker={a.teamKicker} title={a.teamTitle} sub={a.teamSub} />

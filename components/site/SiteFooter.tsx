@@ -6,7 +6,6 @@ import { areas } from "@/content/areas";
 import { ui, type Lang } from "@/content/ui";
 import { href } from "@/lib/i18n";
 import { localizeCategory } from "@/lib/localize";
-import { Verify } from "@/lib/verify";
 import { Wordmark } from "./Wordmark";
 
 const flagshipNames: Record<string, string> = { "emsculpt-neo": "Emsculpt Neo", emface: "Emface", "exion-body": "Exion", emsella: "Emsella", "opus-plasma": "Opus Plasma", "co2-fractional-laser": "CO2", miradry: "Miradry", hydrafacial: "Hydrafacial", "exion-rf-microneedling": "Exion RF microneedling" };
@@ -23,7 +22,7 @@ export function SiteFooter({ lang = "en" }: { lang?: Lang }) {
           <p className="mt-4 max-w-[34ch] text-[0.9375rem] leading-relaxed text-ink-2">{t.footer.blurb}</p>
           <address className="mt-5 not-italic text-[0.9375rem] leading-relaxed">
             <p>{site.address.line1}<br />{site.address.city}, {site.address.state} {site.address.zip}</p>
-            <p className="mt-2"><a href={site.phoneTel} className="font-semibold hover:underline underline-offset-4">{site.phoneDisplay}</a> <span className="text-ink-2">{t.nav.callOrText}</span><Verify note={site.smsVerify} /></p>
+            <p className="mt-2"><a href={site.phoneTel} className="font-semibold hover:underline underline-offset-4">{site.phoneDisplay}</a> <span className="text-ink-2">{t.nav.callOrText}</span></p>
           </address>
           <dl className="mt-4 text-[0.875rem] text-ink-2">
             {site.hours.map((h, i) => (<div key={h.days} className="flex justify-between gap-4 border-b border-rule py-1.5 max-w-[20rem]"><dt>{lang === "es" ? ["Lunes a viernes", "Sábado", "Domingo"][i] : h.days}</dt><dd>{"closed" in h && h.closed ? t.footer.closed : `${h.open} ${t.footer.to} ${h.close}`}</dd></div>))}
@@ -37,7 +36,7 @@ export function SiteFooter({ lang = "en" }: { lang?: Lang }) {
         <nav className="md:col-span-2" aria-label={t.footer.technology}><h2 className="kicker">{t.footer.technology}</h2><ul className="mt-4 space-y-2 text-[0.9375rem]">{flagshipSlugs.map((s) => (<li key={s}><Link href={L(`/treatments/${s}`)} className="hover:underline underline-offset-4">{flagshipNames[s]}</Link></li>))}</ul></nav>
         <nav className="md:col-span-2" aria-label={t.footer.clinic}><h2 className="kicker">{t.footer.clinic}</h2><ul className="mt-4 space-y-2 text-[0.9375rem]">{t.footer.links.map(([h, l]) => (<li key={h}><Link href={L(h)} className="hover:underline underline-offset-4">{l}</Link></li>))}</ul></nav>
         <div className="md:col-span-2"><h2 className="kicker">{t.footer.team}</h2><ul className="mt-4 space-y-2 text-[0.9375rem]">{teamMembers.map((m) => (<li key={m.slug}><Link href={L(`/team/${m.slug}`)} className="hover:underline underline-offset-4">{m.name}</Link></li>))}</ul>
-          <h2 className="kicker mt-8">{t.footer.bookAndPay}</h2><ul className="mt-4 space-y-2 text-[0.9375rem]"><li><Link href={L("/book")} className="hover:underline underline-offset-4">{t.footer.bookOnline}</Link></li><li><a href={site.financing} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">{t.footer.financing}</a><Verify note={site.financingVerify} /></li><li><a href={site.memberships} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">{t.footer.portal}</a><Verify note={site.membershipsVerify} /></li></ul></div>
+          <h2 className="kicker mt-8">{t.footer.bookAndPay}</h2><ul className="mt-4 space-y-2 text-[0.9375rem]"><li><Link href={L("/book")} className="hover:underline underline-offset-4">{t.footer.bookOnline}</Link></li><li><a href={site.financing} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">{t.footer.financing}</a></li><li><a href={site.memberships} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">{t.footer.portal}</a></li></ul></div>
       </div>
       <div className="container-x border-t border-rule py-6 text-[0.8125rem] text-ink-2">
         <p className="kicker !text-ink-2">{t.footer.serving}</p>

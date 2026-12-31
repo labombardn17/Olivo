@@ -17,10 +17,10 @@ export const skinServices: Service[] = [
     ],
     benefits: ["Depth adjusted to texture, lines, or scars", "Fractional pattern, so recovery is quicker", "Face, neck, chest, and hands", "Single session or a short series", "Physician-set settings, not presets"],
     concerns: ["fine-lines-wrinkles", "skin-texture-scars", "sun-damage-pigment"],
-    session: { duration: "About 30 to 45 minutes with numbing", sessions: "One to three sessions, about four weeks apart", downtime: "A few days", feels: "Heat and prickling under topical numbing", results: "Texture change as the skin turns over in the first weeks, with continued change over a few months", verify: "Session count, spacing, and downtime: confirm with Alma protocol and clinic experience" },
+    session: { duration: "About 30 to 45 minutes with numbing", sessions: "One to three sessions, about four weeks apart", downtime: "A few days", feels: "Heat and prickling under topical numbing", results: "Texture change as the skin turns over in the first weeks, with continued change over a few months" },
     goodFor: ["Adults with texture, fine lines, or acne scars who want a shorter recovery than CO2", "People who can protect treated skin from sun for a few weeks", "Anyone cleared at consultation, with skin type and recent isotretinoin use reviewed"],
     faqs: [
-      { q: "How is Opus Plasma different from a laser?", a: "A laser delivers light. Opus Plasma delivers plasma energy from a metal tip that ionizes the air just above the skin. It resurfaces in a fractional pattern like a fractional laser, but with less heat spread into surrounding tissue, which is where the shorter recovery comes from.", verify: "Mechanism wording: confirm with Alma materials" },
+      { q: "How is Opus Plasma different from a laser?", a: "A laser delivers light. Opus Plasma delivers plasma energy from a metal tip that ionizes the air just above the skin. It resurfaces in a fractional pattern like a fractional laser, but with less heat spread into surrounding tissue, which is where the shorter recovery comes from." },
       { q: "How long is the downtime?", a: "Plan on a few days of redness and rough texture, then a light flaking. Most people are comfortable in public with mineral makeup by day three or four. Deeper settings mean a few more days." },
       { q: "How many sessions do I need?", a: "One session makes a visible difference for many people. Scars and deeper lines usually do better with two or three, about four weeks apart. Dr. Olivo sets the plan at consultation." },
       { q: "Can it be combined with other treatments?", a: "Yes. It is often paired with Opus Colibri for eyelids and lip lines in the same visit, and with Botox Cosmetic or filler planned a few weeks apart." },
@@ -29,8 +29,7 @@ export const skinServices: Service[] = [
     image: { slot: "opus-plasma", alt: "Opus Plasma resurfacing at Olivo Med Spa", fallback: "light-1" },
     live: "/services/facial-treatments/opus-plasma/",
     seo: { title: "Opus Plasma Resurfacing in Chicago | Olivo Med Spa", description: "Opus Plasma fractional plasma resurfacing at Olivo Med Spa in Logan Square, Chicago. Depth tuned to texture, lines, and scars. Physician-led since 2013." },
-    es: { name: "Opus Plasma", summary: "Resurfacing fraccionado con plasma para textura, líneas y cicatrices, con una recuperación de pocos días." },
-    verify: ["Downtime comparison with traditional ablative lasers: confirm with Alma materials", "Who performs Opus Plasma and the numbing protocol: clinic to confirm"],
+    es: { name: "Opus Plasma", summary: "Resurfacing fraccionado con plasma para textura, líneas y cicatrices, con una recuperación de pocos días." }
   },
   {
     slug: "co2-fractional-laser",
@@ -46,7 +45,7 @@ export const skinServices: Service[] = [
     ],
     benefits: ["Deepest resurfacing available at the clinic", "Acne scars, etched lines, rough texture", "Usually a single session", "Physician-led plan and written aftercare", "Pairs with Opus Plasma for lighter areas"],
     concerns: ["skin-texture-scars", "fine-lines-wrinkles", "sun-damage-pigment"],
-    session: { duration: "About 45 to 60 minutes with numbing", sessions: "Usually a single session", downtime: "About a week", feels: "Intense heat under numbing, then a sunburn feel for the first days", results: "Smoother texture as the skin heals, with collagen change continuing for several months", verify: "Session length, numbing protocol, and healing timeline: clinic to confirm" },
+    session: { duration: "About 45 to 60 minutes with numbing", sessions: "Usually a single session", downtime: "About a week", feels: "Intense heat under numbing, then a sunburn feel for the first days", results: "Smoother texture as the skin heals, with collagen change continuing for several months" },
     goodFor: ["Adults with deeper acne scars or etched lines", "People who can take about a week away from work and sun", "Anyone cleared at consultation, with skin type and healing history reviewed"],
     faqs: [
       { q: "How much downtime should I plan for?", a: "About a week. Days one to three are red, swollen, and weeping. Days four to seven are peeling. Pinkness can linger for a few weeks and is easy to cover once the skin is closed. You will leave with a written aftercare plan." },
@@ -58,8 +57,7 @@ export const skinServices: Service[] = [
     image: { slot: "co2-fractional-laser", alt: "CO2 fractional laser treatment room at Olivo Med Spa", fallback: "steel-1" },
     live: "/services/laserlight-treatments/co2-laser-fractional-resurfacing/",
     seo: { title: "CO2 Fractional Laser in Logan Square | Olivo Med Spa", description: "CO2 fractional laser at Olivo Med Spa in Logan Square, Chicago. The clinic's deepest resurfacing for scars, lines, and texture, about a week of downtime." },
-    es: { name: "Láser fraccionado CO2", summary: "El resurfacing más profundo de la clínica para textura, cicatrices y líneas, con cerca de una semana de recuperación." },
-    verify: ["CO2 device manufacturer and model: clinic to confirm", "Who performs CO2 and whether anesthesia beyond topical numbing is used: clinic to confirm"],
+    es: { name: "Láser fraccionado CO2", summary: "El resurfacing más profundo de la clínica para textura, cicatrices y líneas, con cerca de una semana de recuperación." }
   },
   {
     slug: "erbium-resurfacing",
@@ -75,7 +73,7 @@ export const skinServices: Service[] = [
     ],
     benefits: ["Shorter recovery than CO2", "Fine lines, mild texture, sun damage", "Precise, with less heat to surrounding skin", "Depth adjusted per area", "Single session or a short series"],
     concerns: ["fine-lines-wrinkles", "skin-texture-scars", "sun-damage-pigment"],
-    session: { duration: "About 30 to 45 minutes with numbing", sessions: "One session, repeated if needed", downtime: "A few days", feels: "Heat and stinging under topical numbing", results: "Smoother texture as the skin peels and settles over the first two weeks", verify: "Erbium session length, downtime, and repeat interval: clinic to confirm" },
+    session: { duration: "About 30 to 45 minutes with numbing", sessions: "One session, repeated if needed", downtime: "A few days", feels: "Heat and stinging under topical numbing", results: "Smoother texture as the skin peels and settles over the first two weeks" },
     goodFor: ["Adults with fine lines or mild texture who want a shorter recovery", "People with sun damage on the face, neck, or hands", "Anyone cleared at consultation, with skin type reviewed"],
     faqs: [
       { q: "Erbium or CO2, which do I need?", a: "Erbium for surface texture, fine lines, and sun damage when you need to be back in a few days. CO2 for deeper scars and etched lines when you can take a week. Dr. Olivo makes the call at consultation after looking at your skin." },
@@ -87,8 +85,7 @@ export const skinServices: Service[] = [
     image: { slot: "erbium-resurfacing", alt: "Erbium laser resurfacing at Olivo Med Spa", fallback: "skin-1" },
     live: "/services/laserlight-treatments/erbium-laser-resurfacing/",
     seo: { title: "Erbium Laser Resurfacing in Chicago | Olivo Med Spa", description: "Erbium laser resurfacing at Olivo Med Spa in Logan Square, Chicago. Lighter ablative resurfacing for fine lines and texture, shorter recovery than CO2." },
-    es: { name: "Resurfacing con láser Erbium", summary: "Resurfacing ablativo más ligero para líneas finas y textura, con una recuperación más corta que el CO2." },
-    verify: ["Erbium device manufacturer and model: clinic to confirm", "Who performs Erbium resurfacing: clinic to confirm"],
+    es: { name: "Resurfacing con láser Erbium", summary: "Resurfacing ablativo más ligero para líneas finas y textura, con una recuperación más corta que el CO2." }
   },
   {
     slug: "exion-rf-microneedling",
@@ -105,11 +102,11 @@ export const skinServices: Service[] = [
     ],
     benefits: ["Texture, acne scars, pores, laxity in one plan", "Face, neck, chest, and body areas", "No surface ablation, so limited peeling", "Used across a wide range of skin types", "Pairs with Exion and Emface on the BTL platform"],
     concerns: ["skin-texture-scars", "sagging-skin", "fine-lines-wrinkles"],
-    session: { duration: "About 45 minutes with numbing", sessions: "Three sessions, about four weeks apart", downtime: "A few days", feels: "Pressure and heat under topical numbing", results: "Texture and firmness change over the weeks after each session, with the fullest change a few months after the series", verify: "Session count, spacing, and timing: confirm with BTL clinical materials" },
+    session: { duration: "About 45 minutes with numbing", sessions: "Three sessions, about four weeks apart", downtime: "A few days", feels: "Pressure and heat under topical numbing", results: "Texture and firmness change over the weeks after each session, with the fullest change a few months after the series" },
     goodFor: ["Adults with acne scars, enlarged pores, or crepey skin", "People who want tightening without a laser recovery", "Anyone cleared at consultation, with skin type and active acne reviewed"],
     faqs: [
       { q: "How is RF microneedling different from regular microneedling?", a: "Standard microneedling makes tiny channels to trigger healing. RF microneedling adds radiofrequency heat through the needle tips, delivered at depth, which does more for tightening and scar remodeling in the same session." },
-      { q: "Does it work on darker skin?", a: "RF microneedling delivers energy below the surface rather than to the pigment layer, so it is commonly used across skin types. Dr. Olivo confirms suitability and settings at consultation.", verify: "Skin-type range claim: confirm with BTL materials" },
+      { q: "Does it work on darker skin?", a: "RF microneedling delivers energy below the surface rather than to the pigment layer, so it is commonly used across skin types. Dr. Olivo confirms suitability and settings at consultation." },
       { q: "How many sessions do I need?", a: "Three is the usual series. Deeper acne scarring may call for more. Results build gradually because collagen remodels over months, so the fullest change shows well after the last session." },
       { q: "Where on the body can it be used?", a: "Face, neck, and chest are most common. It is also used on the abdomen, arms, and thighs for crepey skin or stretch marks, often alongside Exion body tightening." },
     ],
@@ -117,8 +114,7 @@ export const skinServices: Service[] = [
     image: { slot: "exion-rf-microneedling", alt: "Exion RF microneedling at Olivo Med Spa", fallback: "hands-1" },
     live: "/services/laserlight-treatments/microneedling-rf/",
     seo: { title: "Exion RF Microneedling in Chicago | Olivo Med Spa", description: "Exion RF microneedling at Olivo Med Spa in Logan Square, Chicago. Radiofrequency microneedling for texture, acne scars, pores, and tightening." },
-    es: { name: "Microneedling con radiofrecuencia Exion", summary: "Microneedling con radiofrecuencia para textura, cicatrices, poros y firmeza, en rostro y cuerpo." },
-    verify: ["Skin-type range and stretch mark use: confirm with BTL materials", "Who performs Exion RF microneedling: clinic to confirm"],
+    es: { name: "Microneedling con radiofrecuencia Exion", summary: "Microneedling con radiofrecuencia para textura, cicatrices, poros y firmeza, en rostro y cuerpo." }
   },
   {
     slug: "opus-colibri",
@@ -135,10 +131,10 @@ export const skinServices: Service[] = [
     ],
     benefits: ["Eyelids, lip lines, and small scars", "Point-by-point precision", "Short treatment with topical numbing", "Pairs with a full-face Opus Plasma pass", "Physician-set depth for delicate skin"],
     concerns: ["fine-lines-wrinkles", "sagging-skin", "skin-texture-scars"],
-    session: { duration: "About 20 to 30 minutes per area with numbing", sessions: "One to two sessions, about six weeks apart", downtime: "A few days", feels: "Sharp heat at each point under topical numbing", results: "Tightening and smoothing as the small treated zones heal over a few weeks", verify: "Colibri session count, spacing, and downtime: confirm with Alma protocol" },
+    session: { duration: "About 20 to 30 minutes per area with numbing", sessions: "One to two sessions, about six weeks apart", downtime: "A few days", feels: "Sharp heat at each point under topical numbing", results: "Tightening and smoothing as the small treated zones heal over a few weeks" },
     goodFor: ["Adults with crepey eyelid skin or lines around the mouth", "People who want to treat one small area rather than the full face", "Anyone cleared at consultation, with eye history reviewed for eyelid work"],
     faqs: [
-      { q: "Can plasma really be used on the eyelids?", a: "Yes, with the right tip and settings. Colibri is designed for delicate areas. Dr. Olivo assesses the skin and sets depth accordingly, and the eyes are protected during treatment.", verify: "Eye protection protocol: clinic to confirm" },
+      { q: "Can plasma really be used on the eyelids?", a: "Yes, with the right tip and settings. Colibri is designed for delicate areas. Dr. Olivo assesses the skin and sets depth accordingly, and the eyes are protected during treatment." },
       { q: "What does the healing look like?", a: "Small dark dots where each point was treated, with mild swelling around the eyes for a day or two. The dots flake off over five to seven days. Do not pick them." },
       { q: "How is it different from Opus Plasma?", a: "Same energy, different tip. Opus Plasma covers larger areas quickly in a fractional pattern. Colibri is a fine tip for spot work where precision matters more than coverage." },
       { q: "Is this a plasma pen?", a: "No. Opus Colibri is part of Alma's medical Opus platform with controlled energy delivery, used under physician oversight. Handheld plasma pens are a different category of device." },
@@ -147,7 +143,6 @@ export const skinServices: Service[] = [
     image: { slot: "opus-colibri", alt: "Opus Colibri precision plasma at Olivo Med Spa", fallback: "light-1" },
     live: "/services/opus-colibri/",
     seo: { title: "Opus Colibri Eyelid Plasma in Chicago | Olivo Med Spa", description: "Opus Colibri plasma at Olivo Med Spa in Logan Square, Chicago. Precision resurfacing for eyelids, lip lines, and small scars. Physician-led clinic since 2013." },
-    es: { name: "Opus Colibri", summary: "Plasma de precisión para áreas pequeñas como los párpados y el contorno de la boca." },
-    verify: ["Colibri indications for eyelids and perioral area: confirm with Alma materials", "Who performs Opus Colibri: clinic to confirm"],
+    es: { name: "Opus Colibri", summary: "Plasma de precisión para áreas pequeñas como los párpados y el contorno de la boca." }
   },
 ];

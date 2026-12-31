@@ -70,5 +70,5 @@ export function testimonialsNoteFor(lang: Lang) {
 }
 
 export function doctorFor(lang: Lang) {
-  return lang === "es" ? { credentials: doctorEs.credentials, boardLine: doctorEs.boardLine } : { credentials: [...doctor.credentials], boardLine: doctor.boardLine };
+  return lang === "es" ? { credentials: doctorEs.credentials } : { credentials: [...doctor.credentials] };
 }

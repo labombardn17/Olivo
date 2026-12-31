@@ -33,7 +33,7 @@ const concernsFirst: Concern[] = [
     treatments: ["dermal-fillers", "revanesse-versa", "radiesse", "pdo-threads"],
     faqs: [
       { q: "Will filler make me look overdone?", a: "Not when it is placed to replace lost support rather than to add size. Dr. Olivo works conservatively and in stages. You can always add more at a later visit; taking away is harder." },
-      { q: "How long does filler last?", a: "It depends on the product, the area, and how quickly your body breaks it down. Dr. Olivo will give you a realistic range at your consultation and plan touch-ups around it.", verify: "Typical duration ranges by product: confirm with manufacturer labeling" },
+      { q: "How long does filler last?", a: "It depends on the product, the area, and how quickly your body breaks it down. Dr. Olivo will give you a realistic range at your consultation and plan touch-ups around it." },
     ],
     image: { slot: "volume-loss", alt: "Profile view of the cheek and temple, volume loss concern at Olivo Med Spa", fallback: "skin-2" },
     seo: { title: "Volume Loss and Facial Fillers | Olivo Med Spa", description: "Restore lost volume in the cheeks, temples, and under-eyes with physician-placed fillers and collagen stimulators at Olivo Med Spa in Logan Square, Chicago." },
@@ -50,7 +50,7 @@ const concernsFirst: Concern[] = [
     treatments: ["emface", "exion-face", "exion-body", "pdo-threads", "radiesse"],
     faqs: [
       { q: "Can a device really lift skin?", a: "Energy devices tighten by building collagen and, in Emface's case, toning the lifting muscles of the face. The change is gradual and modest compared with surgery. Dr. Olivo will tell you honestly if you are past what a device can do." },
-      { q: "How many sessions does tightening take?", a: "Most protocols are a short series, often four sessions, followed by maintenance. The exact number depends on the device and the area.", verify: "Session counts: confirm against BTL and Alma protocols" },
+      { q: "How many sessions does tightening take?", a: "Most protocols are a short series, often four sessions, followed by maintenance. The exact number depends on the device and the area." },
     ],
     image: { slot: "sagging-skin", alt: "Jawline and neck, sagging skin concern at Olivo Med Spa", fallback: "room-2" },
     seo: { title: "Sagging Skin and Non-Surgical Lifting | Olivo Med Spa", description: "Emface, Exion, and PDO threads for loose skin on the face, neck, and body, planned by a physician at Olivo Med Spa in Logan Square, Chicago. No surgery." },
@@ -67,7 +67,7 @@ const concernsFirst: Concern[] = [
     treatments: ["emsculpt-neo", "laser-lipo", "exion-body", "kybella", "glp-1-weight-management"],
     faqs: [
       { q: "Is this weight loss?", a: "No. Body contouring treats a specific pocket of fat. It suits people close to their goal weight. If weight itself is the issue, Dr. Olivo may discuss medical weight management first." },
-      { q: "How long until I see a change?", a: "Fat clearance is gradual. Most people notice change over the weeks after a series rather than the day after a session.", verify: "Timing of visible change: confirm with manufacturer materials" },
+      { q: "How long until I see a change?", a: "Fat clearance is gradual. Most people notice change over the weeks after a series rather than the day after a session." },
     ],
     image: { slot: "stubborn-fat", alt: "Body contouring treatment room at Olivo Med Spa", fallback: "room-1" },
     seo: { title: "Stubborn Fat Reduction in Chicago | Olivo Med Spa", description: "Non-surgical fat reduction in Logan Square, Chicago. Emsculpt Neo, laser lipo, Exion, and Kybella, matched to the area by Dr. Olivo at Olivo Med Spa." },
@@ -100,7 +100,7 @@ const concernsFirst: Concern[] = [
     ],
     treatments: ["kybella", "exion-face", "laser-lipo", "emface"],
     faqs: [
-      { q: "How many Kybella sessions are typical?", a: "Often two to four, spaced about a month apart, depending on how much fat is present.", verify: "Kybella session count and spacing: confirm with Allergan labeling" },
+      { q: "How many Kybella sessions are typical?", a: "Often two to four, spaced about a month apart, depending on how much fat is present." },
       { q: "Will my skin sag after the fat is gone?", a: "Sometimes skin that was stretched needs help firming. That is why Dr. Olivo assesses skin quality first and may pair fat reduction with a tightening treatment." },
     ],
     image: { slot: "double-chin", alt: "Clinician's hands assessing the area under the chin at Olivo Med Spa", fallback: "hands-1" },

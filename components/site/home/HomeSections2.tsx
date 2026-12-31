@@ -5,11 +5,9 @@ import { Stagger } from "@/components/site/Motion";
 import { SectionHead } from "@/components/site/Blocks";
 import { site } from "@/content/site";
 import { areas } from "@/content/areas";
-import { membershipsVerify } from "@/content/offers";
 import { ui, type Lang } from "@/content/ui";
 import { href } from "@/lib/i18n";
 import { offersFor } from "@/lib/localize";
-import { Verify } from "@/lib/verify";
 import { Arrow, Check, Phone, Pin } from "@/components/functional/Icons";
 
 type P = { lang?: Lang };
@@ -32,7 +30,7 @@ export function MembershipsTeaser({ lang = "en" }: P) {
             </div>
           ))}
         </Stagger>
-        <p className="mt-6 text-center text-[0.8125rem] text-ink-2">{t.memNote}<Verify note={membershipsVerify} /></p>
+        <p className="mt-6 text-center text-[0.8125rem] text-ink-2">{t.memNote}</p>
       </div>
     </section>
   );
@@ -55,7 +53,7 @@ export function VisitBlock({ lang = "en" }: P) {
           </address>
           <dl className="mt-6 grid gap-x-8 gap-y-4 text-[0.9375rem] sm:grid-cols-2">
             <div><dt className="font-semibold">{h.hours}</dt><dd className="text-ink-2">{site.hours.map((x, i) => (<span key={x.days} className="block">{days[i]}: {"closed" in x && x.closed ? t.footer.closed : `${x.open} ${t.footer.to} ${x.close}`}</span>))}</dd></div>
-            <div><dt className="font-semibold">{h.parking}</dt><dd className="text-ink-2">{lang === "es" ? "Estacionamiento en la calle en Fullerton y calles cercanas. La estación California de la Línea Azul y el autobús 74 Fullerton quedan a pocos pasos." : site.transit}<Verify note={site.transitVerify} /></dd></div>
+            <div><dt className="font-semibold">{h.parking}</dt><dd className="text-ink-2">{lang === "es" ? "Estacionamiento en la calle en Fullerton y calles cercanas. La estación California de la Línea Azul y el autobús 74 Fullerton quedan a pocos pasos." : site.transit}</dd></div>
           </dl>
           <div className="mt-8 flex flex-wrap gap-3"><a href={site.directionsUrl} target="_blank" rel="noopener noreferrer" className="btn btn-outline btn-sm">{h.directions}</a><a href={href(lang, site.booking)} className="btn btn-primary btn-sm">{h.bookVisit}</a></div>
           <p className="mt-8 text-[0.8125rem] text-ink-2">{h.alsoServing}</p>

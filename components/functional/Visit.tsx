@@ -1,7 +1,6 @@
 import { clinic, faq, sectionCopy } from "@/content/olivo";
 import { MapPlaceholder } from "@/components/shared/MapPlaceholder";
 import { InstagramTiles } from "@/components/shared/InstagramTiles";
-import { Verify } from "@/lib/verify";
 import { Phone, Pin } from "./Icons";
 
 /** Visit: map, address, hours, phone, parking, directions, and the Instagram block. */
@@ -19,8 +18,8 @@ export function Visit() {
             <p className="mt-3 flex items-center gap-3"><Phone className="h-4 w-4 shrink-0 text-accent-text" /><a href={clinic.phoneTel} className="font-semibold hover:underline underline-offset-4">{clinic.phoneDisplay}</a></p>
           </address>
           <dl className="mt-6 grid gap-x-8 gap-y-3 text-[0.9375rem] sm:grid-cols-2">
-            <div><dt className="font-semibold">Hours</dt><dd className="text-ink-2">{clinic.hours.placeholder}<Verify note={clinic.hours.verify} /></dd></div>
-            <div><dt className="font-semibold">Parking and transit</dt><dd className="text-ink-2">{clinic.transit.line}<Verify note={clinic.transit.verify} /></dd></div>
+            <div><dt className="font-semibold">Hours</dt><dd className="text-ink-2">{clinic.hours.placeholder}</dd></div>
+            <div><dt className="font-semibold">Parking and transit</dt><dd className="text-ink-2">{clinic.transit.line}</dd></div>
           </dl>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={maps} target="_blank" rel="noopener noreferrer" className="btn btn-outline btn-sm">Get directions</a>
@@ -46,7 +45,7 @@ export function Faq() {
                 {f.q}
                 <span className="faq-plus text-[1.5rem] font-light leading-none text-accent-text" aria-hidden="true">+</span>
               </summary>
-              <p className="mt-3 max-w-[60ch] leading-relaxed text-ink-2">{f.a}{f.verify && <Verify note={f.verify} />}</p>
+              <p className="mt-3 max-w-[60ch] leading-relaxed text-ink-2">{f.a}</p>
             </details>
           ))}
         </div>

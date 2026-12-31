@@ -2,7 +2,6 @@ import { HeroVideo } from "@/components/shared/HeroVideo";
 import { withBase } from "@/lib/base";
 
 import { clinic, cta, proof, trust } from "@/content/olivo";
-import { Verify } from "@/lib/verify";
 import { Stars } from "./Icons";
 
 export type HeroVariant = "photo" | "film" | "split" | "framed" | "block";
@@ -101,7 +100,7 @@ export function TrustBar() {
   return (
     <div className="border-b border-rule bg-ground" aria-label="Trust facts">
       <div className="container-x flex flex-col items-center justify-center gap-3 py-4 text-center text-[0.9375rem] sm:flex-row sm:gap-6">
-        <span className="inline-flex items-center gap-2"><Stars /> <span className="font-semibold">[PLACEHOLDER RATING]</span> <span className="text-ink-2">{trust.google}</span><Verify note={trust.googleVerify} /></span>
+        <span className="inline-flex items-center gap-2"><Stars /> <span className="font-semibold">[PLACEHOLDER RATING]</span> <span className="text-ink-2">{trust.google}</span></span>
         <span className="hidden text-rule sm:inline" aria-hidden="true">|</span>
         <span className="text-ink-2">{proof.physician}</span>
         <span className="hidden text-rule sm:inline" aria-hidden="true">|</span>

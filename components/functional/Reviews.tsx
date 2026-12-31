@@ -1,6 +1,5 @@
-import { results, resultsVerify, reviewPlaceholder, sectionCopy, trust } from "@/content/olivo";
+import { results, reviewPlaceholder, sectionCopy, trust } from "@/content/olivo";
 import { BeforeAfter } from "@/components/shared/BeforeAfter";
-import { Verify } from "@/lib/verify";
 import { Arrow, Stars } from "./Icons";
 
 /** Before and after preview with a reveal slider, and the caption rules. */
@@ -11,7 +10,7 @@ export function ResultsPreview({ dark = true }: { dark?: boolean }) {
         <div className="mx-auto max-w-2xl text-center">
           <span className="pill">Results</span>
           <h2 id="results-title" className="section-title mt-4">{sectionCopy.resultsHeading}</h2>
-          <p className="section-sub mx-auto mt-4">Drag the divider. Real before and after images require written patient authorization and are labelled with treatment and session count only.<Verify note={resultsVerify} /></p>
+          <p className="section-sub mx-auto mt-4">Drag the divider. Real before and after images require written patient authorization and are labelled with treatment and session count only.</p>
         </div>
         <div className="mx-auto mt-10 max-w-3xl">
           <BeforeAfter
@@ -35,7 +34,7 @@ export function Reviews() {
     <section id="reviews" aria-labelledby="reviews-title" className="py-20 md:py-28">
       <div className="container-x">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="pill"><Stars /> [PLACEHOLDER RATING] · {trust.google}<Verify note={trust.googleVerify} /></span>
+          <span className="pill"><Stars /> [PLACEHOLDER RATING] · {trust.google}</span>
           <h2 id="reviews-title" className="section-title mt-4">{sectionCopy.reviewsHeading}</h2>
         </div>
         <ul className="mt-12 grid gap-6 md:grid-cols-3">

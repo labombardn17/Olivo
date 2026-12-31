@@ -18,15 +18,13 @@ export const clinic = {
   booking: "https://www.vagaro.com/olivomedspa/book-now",
   financing: { name: "Cherry", line: "Financing available through Cherry." },
   instagram: {
-    handle: "@olivomedspa",
-    verify: "Instagram handle: client to confirm",
+    handle: "@olivomedspa"
   },
-  hours: { placeholder: "Hours to be supplied by the clinic.", verify: "Hours: client to supply" },
+  hours: { placeholder: "Hours to be supplied by the clinic." },
   transit: {
-    line: "Street parking on Fullerton. The Blue Line is a short walk.",
-    verify: "Parking and transit note: client to confirm",
+    line: "Street parking on Fullerton. The Blue Line is a short walk."
   },
-  language: { verify: "Client to confirm Spanish content" },
+  language: { },
   trademarkLine: "All product names are trademarks of their respective owners.",
   medicalDirector: "Medical director: Jacqueline Olivo, MD.",
   accessibility:
@@ -44,10 +42,7 @@ export const doctor = {
     "Licensed since 2007, practicing medicine for more than 15 years",
     "Founder, Olivo Medical Wellness Center",
   ],
-  boardLine: "Certified in aesthetic medicine by the American Board of Aesthetic Medicine",
-  boardVerify: "counsel to confirm board name and advertising compliance",
-  bio: "Dr. Olivo trained in family medicine and has practiced since 2007. She opened Olivo Med Spa in 2013 and leads it as a physician, not a licensee.",
-  bioVerify: "'leads it as a physician, not a licensee' is inferred; client to confirm",
+  bio: "Dr. Olivo trained in family medicine and has practiced since 2007. She opened Olivo Med Spa in 2013 and leads it as a physician, not a licensee."
 } as const;
 
 export const team = [
@@ -56,8 +51,6 @@ export const team = [
   { name: "Bianca Esparza", role: "Aesthetics team" },
   { name: "Valeria Mendez", role: "Aesthetics team" },
 ] as const;
-
-export const teamRoleVerify = "Team roles beyond credentials shown: client to confirm";
 
 /** Trust facts, sourced. Concepts rotate order and phrasing. */
 export const proof = {
@@ -69,7 +62,6 @@ export const proof = {
 } as const;
 
 export const memberships = {
-  verify: "Membership perks are placeholders; client to supply the real terms",
   tiers: [
     {
       name: "Skincare membership",
@@ -91,8 +83,6 @@ export const results = [
   { treatment: "Emface", sessions: "4 sessions" },
 ] as const;
 
-export const resultsVerify = "Session counts are illustrative until real cases are authorized";
-
 export const firstVisit = [
   { step: "Consultation", line: "A conversation with the clinical team about what you want to change." },
   { step: "Plan", line: "A written plan, in plain words, with what to expect." },
@@ -100,8 +90,6 @@ export const firstVisit = [
   { step: "Aftercare", line: "Instructions for the days after, and a number to call." },
   { step: "Follow-up", line: "A check on the result and what, if anything, comes next." },
 ] as const;
-
-export const firstVisitVerify = "First-visit steps describe a typical process; clinic to confirm";
 
 export const nav = [
   { label: "Treatments", href: "#treatments" },
@@ -113,8 +101,7 @@ export const nav = [
 ] as const;
 
 export const trust = {
-  google: "Google reviews",
-  googleVerify: "Google rating and review count: client to supply verified figures before launch",
+  google: "Google reviews"
 } as const;
 
 export const footerPolicies = ["Privacy", "Terms", "Accessibility", "Patient rights"] as const;

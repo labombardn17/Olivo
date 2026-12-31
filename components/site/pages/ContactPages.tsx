@@ -12,7 +12,6 @@ import { Photo } from "@/components/site/Photo";
 import { gallery } from "@/content/photos";
 import { Crumbs, CtaBand, FaqList } from "@/components/site/Blocks";
 import { buildMeta } from "@/lib/meta";
-import { Verify } from "@/lib/verify";
 import { Phone } from "@/components/functional/Icons";
 
 export const resultsMeta = (lang: Lang) => buildMeta(lang === "es"
@@ -27,7 +26,7 @@ export function ResultsPage({ lang }: { lang: Lang }) {
         <Crumbs lang={lang} items={[{ name: t.blocks.home, href: "/" }, { name: p.crumb }]} />
         <p className="kicker mt-8">{p.kicker}</p><h1 className="section-title mt-3 balance">{p.title}</h1>
         <div className="prose">{p.body.map((x) => <p key={x.slice(0, 20)}>{x}</p>)}</div>
-        <ul className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">{gallery.map((g) => (<li key={g.slot}><figure><Photo slot={g.slot} fallback="skin-1" alt={`${g[lang]}, ${lang === "es" ? "antes y después" : "before and after"}`} lang={lang} className="img-frame aspect-square shadow-[var(--shadow-card)]" sizes="(min-width: 40rem) 33vw, 50vw" /><figcaption className="mt-2 text-[0.8125rem] text-ink-2">{g[lang]}</figcaption></figure></li>))}</ul><Verify note="Gallery: confirm a signed release is on file for each case shown" />
+        <ul className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">{gallery.map((g) => (<li key={g.slot}><figure><Photo slot={g.slot} fallback="skin-1" alt={`${g[lang]}, ${lang === "es" ? "antes y después" : "before and after"}`} lang={lang} className="img-frame aspect-square shadow-[var(--shadow-card)]" sizes="(min-width: 40rem) 33vw, 50vw" /><figcaption className="mt-2 text-[0.8125rem] text-ink-2">{g[lang]}</figcaption></figure></li>))}</ul>
       </div></section>
       <CtaBand title={p.cta} line={p.ctaLine} lang={lang} />
     </>
@@ -78,7 +77,7 @@ export function ContactPage({ lang }: { lang: Lang }) {
         <h1 className="section-title mt-8 balance">{p.title}</h1>
         <p className="lede mt-3 max-w-[52ch]">{p.lede}</p>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
-          <a href={site.sms(p.sms)} className="card lift p-7"><p className="kicker">{p.textNow}</p><p className="font-display mt-2 text-[1.75rem]">{site.phoneDisplay}</p><p className="mt-2 text-[0.9375rem] text-ink-2">{p.textLine}</p><Verify note={site.smsVerify} /></a>
+          <a href={site.sms(p.sms)} className="card lift p-7"><p className="kicker">{p.textNow}</p><p className="font-display mt-2 text-[1.75rem]">{site.phoneDisplay}</p><p className="mt-2 text-[0.9375rem] text-ink-2">{p.textLine}</p></a>
           <a href={site.phoneTel} className="card lift p-7"><p className="kicker">{p.call}</p><p className="font-display mt-2 inline-flex items-center gap-3 text-[1.75rem]"><Phone className="h-5 w-5 text-accent-text" />{site.phoneDisplay}</p><p className="mt-2 text-[0.9375rem] text-ink-2">{p.callLine}</p></a>
           <Link href={href(lang, "/book")} className="card lift p-7 !border-accent"><p className="kicker">{p.bookOnline}</p><p className="font-display mt-2 text-[1.75rem]">{p.bookTitle}</p><p className="mt-2 text-[0.9375rem] text-ink-2">{p.bookLine}</p></Link>
         </div>
@@ -105,7 +104,7 @@ export function BookPage({ lang }: { lang: Lang }) {
           <ul className="mt-6 space-y-2 text-[0.9375rem] text-ink-2">{p.facts.map((f) => <li key={f}>{f}</li>)}</ul>
           <div className="mt-8 flex flex-col gap-3"><a href={site.sms(t.textNow.body)} className="btn btn-outline">{p.preferText}</a><a href={site.phoneTel} className="btn btn-outline"><Phone />{p.call} {site.phoneDisplay}</a><a href={site.bookingExternal} target="_blank" rel="noopener noreferrer" className="link-arrow text-[0.875rem]">{p.vagaro}</a></div>
           <p className="mt-6 text-[0.8125rem] text-ink-2">{p.notSure} <Link href={href(lang, "/quiz")} className="link-arrow">{p.quiz}</Link> {p.first}</p>
-          <Verify note={site.bookingVerify} />
+          
         </div>
         <BookingWidget lang={lang} />
       </div>

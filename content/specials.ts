@@ -27,7 +27,6 @@ export interface Offer {
   tiers: Tier[];
   /** Treatment page, when there is one. */
   href?: string;
-  verify?: string;
 }
 
 export interface Campaign {
@@ -39,7 +38,6 @@ export interface Campaign {
   layout: "cards" | "menu";
   offers: Offer[];
   footer?: { text: T; href: string };
-  verify?: string;
   /** Kept off the page until switched on, even inside its dates. */
   hidden?: boolean;
   /** The clinic's flyers for this campaign, shown above the prices while it runs. */
@@ -56,7 +54,6 @@ const series = (main: [number, number], touch: [number, number]): Tier[] => [
   { rows: [{ sessions: 4, price: main[0] }, { sessions: 6, price: main[1] }] },
   { label: { en: "Touch up package", es: "Paquete de retoque" }, rows: [{ sessions: 4, price: touch[0] }, { sessions: 6, price: touch[1] }] },
 ];
-const touchVerify = "Confirm who qualifies for touch up pricing (prior series patients only?).";
 const noPage = (name: string) => `${name}: no treatment page on the site yet, so this item is unlinked`;
 const flyer = (n: number, en: string, es: string) => ({ src: `/specials/olivo-november-specials-${n}.webp`, width: 600, height: 928, alt: { en, es } });
 
@@ -78,11 +75,10 @@ export const campaigns: Campaign[] = [
         name: { en: "miraDry", es: "miraDry" },
         line: { en: "Lasting reduction of underarm sweat and odor, usually in one or two sessions.", es: "Reducción duradera del sudor y el olor de las axilas, normalmente en una o dos sesiones." },
         href: "/treatments/miradry",
-        verify: "miraDry 2 and 3 session rows: Nov 2 plan recommended advertising one session only; flyer lists 2 and 3 sessions. Nate to confirm before merge.",
         tiers: [{ rows: [{ sessions: 1, price: 1800 }, { sessions: 2, price: 3200 }, { sessions: 3, price: 4500 }] }],
       },
-      { id: "microneedling", name: { en: "Microneedling", es: "Microneedling" }, verify: noPage("Microneedling"), tiers: [{ rows: [{ sessions: 1, price: 170 }, { sessions: 3, price: 450, save: 60 }] }] },
-      { id: "rf-microneedling-rohrer", name: { en: "Microneedling RF with Rohrer", es: "Microneedling RF con Rohrer" }, verify: noPage("Microneedling RF with Rohrer (a different device from Exion RF microneedling)"), tiers: [{ rows: [{ sessions: 1, price: 250 }, { sessions: 3, price: 675, save: 75 }] }] },
+      { id: "microneedling", name: { en: "Microneedling", es: "Microneedling" }, tiers: [{ rows: [{ sessions: 1, price: 170 }, { sessions: 3, price: 450, save: 60 }] }] },
+      { id: "rf-microneedling-rohrer", name: { en: "Microneedling RF with Rohrer", es: "Microneedling RF con Rohrer" }, tiers: [{ rows: [{ sessions: 1, price: 250 }, { sessions: 3, price: 675, save: 75 }] }] },
       { id: "neck-add-on", name: { en: "Neck add-on", es: "Complemento para el cuello" }, line: { en: "With either microneedling.", es: "Con cualquiera de los dos microneedling." }, tiers: one(50, "session") },
       {
         id: "hydrafacial",
@@ -94,8 +90,8 @@ export const campaigns: Campaign[] = [
           { rows: [{ label: { en: "Dermaplane or mask add-on", es: "Complemento de dermaplaning o mascarilla" }, price: 30, per: "each" }] },
         ],
       },
-      { id: "emsculpt-neo", name: { en: "EMSculpt NEO", es: "EMSculpt NEO" }, line: { en: "Builds muscle and reduces fat in the same 30-minute session, without surgery.", es: "Desarrolla músculo y reduce grasa en la misma sesión de 30 minutos, sin cirugía." }, href: "/treatments/emsculpt-neo", verify: touchVerify, tiers: series([1700, 2200], [1250, 1500]) },
-      { id: "emface", name: { en: "EMFACE", es: "EMFACE" }, line: { en: "Lifts and tones the face with synchronized radiofrequency and muscle stimulation, no needles.", es: "Eleva y tonifica el rostro con radiofrecuencia y estimulación muscular sincronizadas, sin agujas." }, href: "/treatments/emface", verify: touchVerify, tiers: series([1700, 2200], [1200, 1500]) },
+      { id: "emsculpt-neo", name: { en: "EMSculpt NEO", es: "EMSculpt NEO" }, line: { en: "Builds muscle and reduces fat in the same 30-minute session, without surgery.", es: "Desarrolla músculo y reduce grasa en la misma sesión de 30 minutos, sin cirugía." }, href: "/treatments/emsculpt-neo", tiers: series([1700, 2200], [1250, 1500]) },
+      { id: "emface", name: { en: "EMFACE", es: "EMFACE" }, line: { en: "Lifts and tones the face with synchronized radiofrequency and muscle stimulation, no needles.", es: "Eleva y tonifica el rostro con radiofrecuencia y estimulación muscular sincronizadas, sin agujas." }, href: "/treatments/emface", tiers: series([1700, 2200], [1200, 1500]) },
     ],
   },
   {
@@ -106,7 +102,6 @@ export const campaigns: Campaign[] = [
     until: "2026-11-30",
     layout: "cards",
     hidden: true,
-    verify: "Black Friday add-on: switched off until Dr. Olivo confirms the weekend offer; set hidden to false to show it",
     offers: [
       {
         id: "miradry-bf",
@@ -132,7 +127,6 @@ export const campaigns: Campaign[] = [
         name: { en: "Emsella", es: "Emsella" },
         line: { en: "Seated pelvic floor strengthening, fully clothed.", es: "Fortalecimiento del piso pélvico sentada y con la ropa puesta." },
         href: "/treatments/emsella",
-        verify: "Emsella and CO2 rows: flyer prints 'each' after package prices; confirm whether that means per session",
         tiers: [
           { rows: [{ sessions: 6, price: 599, per: "each" }] },
           { label: { en: "Add the CO2 intimate laser, only with Emsella", es: "Agregue el láser CO2 íntimo, solo con Emsella" }, rows: [{ sessions: 3, price: 1500, per: "each" }] },
@@ -147,7 +141,6 @@ export const campaigns: Campaign[] = [
       {
         id: "co2-intimate",
         name: { en: "CO2 intimate laser", es: "Láser CO2 íntimo" },
-        verify: "CO2 intimate laser: flyer says 'CO2 vaginal rejuvenation'; renamed and its benefit claims left off because the FDA has warned against marketing energy devices for vaginal rejuvenation. Medical director to confirm wording",
         tiers: [{ rows: [{ sessions: 3, price: 1800, per: "each" }, { sessions: 6, price: 3000, per: "each" }] }],
       },
     ],

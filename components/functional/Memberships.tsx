@@ -1,5 +1,4 @@
 import { clinic, memberships, sectionCopy, skincareLines, cta } from "@/content/olivo";
-import { Verify } from "@/lib/verify";
 import { Check } from "./Icons";
 
 /** Two membership cards, financing line, skincare lines. No pricing until the client supplies terms. */
@@ -10,14 +9,14 @@ export function Memberships() {
         <div className="mx-auto max-w-2xl text-center">
           <span className="pill">Memberships</span>
           <h2 id="memberships-title" className="section-title mt-4">{sectionCopy.membershipsHeading}</h2>
-          <p className="section-sub mx-auto mt-4">{sectionCopy.membershipsIntro} {clinic.financing.line}<Verify note={memberships.verify} /></p>
+          <p className="section-sub mx-auto mt-4">{sectionCopy.membershipsIntro} {clinic.financing.line}</p>
         </div>
         <div className="mx-auto mt-12 grid max-w-4xl gap-6 md:grid-cols-2">
           {memberships.tiers.map((t, i) => (
             <div key={t.name} className={`card p-8 ${i === 1 ? "!border-accent" : ""}`}>
               {i === 1 && <span className="pill mb-4">Includes body treatments</span>}
               <h3 className="font-display text-[1.75rem]">{t.name}</h3>
-              <p className="mt-1 text-[0.9375rem] text-ink-2">Monthly. Cancel any time.<Verify note="Membership terms: client to supply" /></p>
+              <p className="mt-1 text-[0.9375rem] text-ink-2">Monthly. Cancel any time.</p>
               <ul className="mt-6 space-y-3 text-[0.9375rem]">
                 {t.perks.map((p) => (
                   <li key={p} className="flex items-start gap-3"><Check className="mt-1 h-4 w-4 shrink-0 text-accent-text" />{p}</li>

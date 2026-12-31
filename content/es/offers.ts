@@ -13,11 +13,10 @@ export const membershipTiersEs: readonly TierEs<(typeof membershipTiers)[number]
 
 export const specialsEs: typeof specials = {
   intro: "Ofertas vigentes en la clínica, confirmadas al reservar. ¿Preguntas sobre un paquete? Escriba o llame y una persona le responderá en horario de atención.",
-  verify: "Specials: current campaigns live in content/specials.ts, transcribed from the clinic's flyers and ads; these items show only when no campaign is running",
   items: [
     { name: "Tratamiento destacado del mes", line: "Pregunte por el tratamiento con dispositivo destacado de este mes cuando reserve." },
     { name: "Consulta para pacientes nuevos", line: "Una consulta con el equipo clínico para elaborar un plan por escrito." },
-    { name: "Mes de membresía", line: "Únase a Skin Club o a los clubes corporales y el crédito de su primer mes se aplica a su próxima visita.", verify: "Membership month offer: illustrative, clinic to confirm or remove" },
+    { name: "Mes de membresía", line: "Únase a Skin Club o a los clubes corporales y el crédito de su primer mes se aplica a su próxima visita." },
   ],
 };
 
@@ -27,7 +26,6 @@ export const financingEs: typeof financing = {
     "Cherry es un proveedor externo de planes de pago que utiliza la clínica. Usted solicita en línea en unos minutos, Cherry le indica para qué califica y usted elige un plan al pagar.",
     "Solicitar no afecta su puntaje de crédito de la manera en que lo hace una consulta formal. Los términos, las tasas y la aprobación los establece Cherry, no Olivo Med Spa.",
   ],
-  verify: "Cherry application mechanics and credit-check language: confirm with Cherry's current merchant guidance",
   faqs: [
     { q: "¿Qué tratamientos puedo financiar?", a: "Cualquier tratamiento o paquete de la clínica puede pagarse a través de Cherry, sujeto a aprobación." },
     { q: "¿Cuándo debo solicitarlo?", a: "Antes de su visita a través del enlace de Cherry, o en la recepción el mismo día." },
@@ -37,10 +35,9 @@ export const financingEs: typeof financing = {
 
 export const skincareEs: typeof skincare = {
   lines: [
-    { name: "Alastin", line: "Cuidado de la piel a base de péptidos diseñado en torno a los procedimientos: antes, después y todos los días entre uno y otro.", verify: "Alastin line description: confirm with brand materials" },
+    { name: "Alastin", line: "Cuidado de la piel a base de péptidos diseñado en torno a los procedimientos: antes, después y todos los días entre uno y otro." },
     { name: "ZO Skin Health", line: "Protocolos dispensados por médicos, creados por el Dr. Zein Obagi para tono, textura y pigmentación." },
     { name: "Skinbetter Science", line: "Fórmulas con estudios clínicos dispensadas únicamente a través de proveedores autorizados." },
   ],
-  note: "Dispensado por el equipo clínico después de una consulta de piel. Compre en la clínica o pregunte cómo hacer un pedido.",
-  verify: "Online skincare store link: clinic to supply",
+  note: "Dispensado por el equipo clínico después de una consulta de piel. Compre en la clínica o pregunte cómo hacer un pedido."
 };

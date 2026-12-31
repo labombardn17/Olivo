@@ -4,7 +4,6 @@ import { site } from "@/content/site";
 import type { Faq } from "@/content/types";
 import { ui, type Lang } from "@/content/ui";
 import { href } from "@/lib/i18n";
-import { Verify } from "@/lib/verify";
 import { Arrow, Phone } from "@/components/functional/Icons";
 import { Reveal } from "@/components/shared/Reveal";
 import { Magnetic } from "@/components/site/Motion";
@@ -45,7 +44,7 @@ export function FaqList({ faqs, title, id = "faq", lang = "en" }: { faqs: Faq[];
           {faqs.map((f) => (
             <details key={f.q} className="faq py-4">
               <summary className="flex items-center justify-between gap-4 text-[1.0625rem] font-semibold">{f.q}<span className="faq-plus text-[1.5rem] font-light leading-none text-accent-text" aria-hidden="true">+</span></summary>
-              <p className="mt-3 max-w-[62ch] leading-relaxed text-ink-2">{f.a}{f.verify && <Verify note={f.verify} />}</p>
+              <p className="mt-3 max-w-[62ch] leading-relaxed text-ink-2">{f.a}</p>
             </details>
           ))}
         </div>
@@ -67,7 +66,7 @@ export function CtaBand({ title, line, sms, lang = "en" }: { title?: string; lin
             <a href={site.sms(sms ?? t.textNow.body)} className="btn btn-outline">{t.nav.textUs}</a>
             <a href={site.phoneTel} className="btn btn-outline"><Phone />{site.phoneDisplay}</a>
           </div>
-          <p className="mt-5 text-[0.875rem] text-ink-2">{t.blocks.financingNote}<Verify note={site.financingVerify} /></p>
+          <p className="mt-5 text-[0.875rem] text-ink-2">{t.blocks.financingNote}</p>
         </Reveal>
       </div>
     </section>

@@ -16,7 +16,7 @@ export const facialServices: Service[] = [
     ],
     benefits: ["Cleanse, exfoliate, extract, hydrate", "About 30 to 45 minutes", "No downtime, no peeling", "Boosters for specific concerns", "Monthly maintenance option"],
     concerns: ["dull-tired-skin", "acne-breakouts", "skin-texture-scars"],
-    session: { duration: "About 30 to 45 minutes", sessions: "Single session, monthly for maintenance", downtime: "None", feels: "Cool suction moving across the skin", results: "Clearer, more hydrated skin the same day", verify: "Booster menu and session length: clinic to confirm" },
+    session: { duration: "About 30 to 45 minutes", sessions: "Single session, monthly for maintenance", downtime: "None", feels: "Cool suction moving across the skin", results: "Clearer, more hydrated skin the same day" },
     goodFor: ["Adults who want visible freshness before an event", "People with congested pores or dull skin", "Anyone cleared at consultation, including most skin types"],
     faqs: [
       { q: "Is Hydrafacial good for acne-prone skin?", a: "Often, yes. The extraction step clears congestion without squeezing, and a clarifying booster can be added. Active inflamed breakouts are assessed first and may be worked around." },
@@ -27,8 +27,7 @@ export const facialServices: Service[] = [
     image: { slot: "hydrafacial", alt: "Hydrafacial treatment at Olivo Med Spa", fallback: "room-3" },
     live: "/hydrafacial/",
     seo: { title: "Hydrafacial in Logan Square, Chicago | Olivo Med Spa", description: "Hydrafacial at Olivo Med Spa in Logan Square, Chicago. Cleanse, extract, and hydrate in one 30 to 45 minute visit with no downtime. Physician-led since 2013." },
-    es: { name: "Hydrafacial", summary: "Limpia, extrae e hidrata en una sola visita de 30 a 45 minutos, sin tiempo de recuperación." },
-    verify: ["Hydrafacial booster options offered: clinic to confirm", "Who performs facials (aesthetician or nurse): clinic to confirm"],
+    es: { name: "Hydrafacial", summary: "Limpia, extrae e hidrata en una sola visita de 30 a 45 minutos, sin tiempo de recuperación." }
   },
   {
     slug: "glass-skin-facial",
@@ -43,10 +42,10 @@ export const facialServices: Service[] = [
     ],
     benefits: ["Brightening and hydration in layers", "Smooth, light-reflecting finish", "About an hour, no downtime", "Good before an event", "Protocol matched to your skin"],
     concerns: ["dull-tired-skin", "sun-damage-pigment", "skin-texture-scars"],
-    session: { duration: "About 60 minutes", sessions: "Single session, every four to six weeks", downtime: "None", feels: "Cool, layered products with light massage", results: "A visibly brighter, more hydrated surface the same day", verify: "Glass Skin facial protocol, products, and duration: clinic to confirm" },
+    session: { duration: "About 60 minutes", sessions: "Single session, every four to six weeks", downtime: "None", feels: "Cool, layered products with light massage", results: "A visibly brighter, more hydrated surface the same day" },
     goodFor: ["Adults with dull or dehydrated skin", "People preparing for photos or an event", "Anyone cleared at consultation"],
     faqs: [
-      { q: "What products are used?", a: "Professional lines the clinic carries, including Alastin, ZO Skin Health, and Skinbetter Science, chosen for your skin on the day.", verify: "Confirm which lines are used in this facial" },
+      { q: "What products are used?", a: "Professional lines the clinic carries, including Alastin, ZO Skin Health, and Skinbetter Science, chosen for your skin on the day." },
       { q: "Is it the same as a Hydrafacial?", a: "No. Hydrafacial is device-based and focuses on extraction and hydration. The Glass Skin facial is hands-on and layers brightening actives for tone and luminosity. Some people alternate the two." },
       { q: "How long does the glow last?", a: "The hydration and brightness are most visible for several days to a week. Repeating every four to six weeks with home care keeps it going." },
     ],
@@ -54,8 +53,7 @@ export const facialServices: Service[] = [
     image: { slot: "glass-skin-facial", alt: "Glass Skin facial at Olivo Med Spa", fallback: "skin-1" },
     live: "/glass-skin/",
     seo: { title: "Glass Skin Facial in Logan Square | Olivo Med Spa", description: "Glass Skin facial at Olivo Med Spa in Logan Square, Chicago. A layered brightening and hydration facial for a smooth, luminous finish with no downtime." },
-    es: { name: "Facial Glass Skin", summary: "Un facial de iluminación e hidratación en capas para un acabado liso y luminoso." },
-    verify: ["Glass Skin facial steps and product line: clinic to confirm"],
+    es: { name: "Facial Glass Skin", summary: "Un facial de iluminación e hidratación en capas para un acabado liso y luminoso." }
   },
   {
     slug: "red-out-facial",
@@ -70,7 +68,7 @@ export const facialServices: Service[] = [
     ],
     benefits: ["No acids, steam, or harsh extraction", "Cooling and barrier-supporting steps", "About 45 to 60 minutes", "No downtime", "Pairs with Laser Genesis for lasting redness"],
     concerns: ["dull-tired-skin", "acne-breakouts"],
-    session: { duration: "About 45 to 60 minutes", sessions: "Single session, monthly if desired", downtime: "None", feels: "Cool and soothing throughout", results: "Calmer, less flushed skin the same day", verify: "Red Out facial protocol and products: clinic to confirm" },
+    session: { duration: "About 45 to 60 minutes", sessions: "Single session, monthly if desired", downtime: "None", feels: "Cool and soothing throughout", results: "Calmer, less flushed skin the same day" },
     goodFor: ["Adults with rosacea-type flushing or sensitive skin", "People whose skin reacts to most facials", "Anyone cleared at consultation, with active flares assessed first"],
     faqs: [
       { q: "Can I get this during a flare?", a: "Sometimes. The steps are chosen to calm rather than provoke, but an active flare is assessed first. If the skin is too inflamed, you may be asked to wait a week or two." },
@@ -81,8 +79,7 @@ export const facialServices: Service[] = [
     image: { slot: "red-out-facial", alt: "Red Out calming facial at Olivo Med Spa", fallback: "skin-2" },
     live: "/services/facial-treatments/red-out-facial/",
     seo: { title: "Red Out Facial for Redness in Chicago | Olivo Med Spa", description: "Red Out facial at Olivo Med Spa in Logan Square, Chicago. A calming, barrier-supporting facial for redness-prone and reactive skin, with no downtime." },
-    es: { name: "Facial Red Out", summary: "Un facial calmante para la piel propensa a rojeces y reactiva, sin tiempo de recuperación." },
-    verify: ["Red Out facial protocol and products: clinic to confirm"],
+    es: { name: "Facial Red Out", summary: "Un facial calmante para la piel propensa a rojeces y reactiva, sin tiempo de recuperación." }
   },
   {
     slug: "pca-chemical-peels",
@@ -98,7 +95,7 @@ export const facialServices: Service[] = [
     ],
     benefits: ["Strengths from no-peel to several days of flaking", "Dullness, breakouts, pigment, fine lines", "Face, neck, chest, back, and hands", "Series of three to six", "Peel selected by physician-led assessment"],
     concerns: ["dull-tired-skin", "acne-breakouts", "sun-damage-pigment", "fine-lines-wrinkles"],
-    session: { duration: "About 30 to 45 minutes", sessions: "Three to six, two to four weeks apart", downtime: "Minimal to a few days, depending on strength", feels: "Tingling and warmth for a few minutes", results: "Brighter skin within a week, with pigment and texture change over the series", verify: "PCA peel menu, strengths offered, and series spacing: clinic to confirm" },
+    session: { duration: "About 30 to 45 minutes", sessions: "Three to six, two to four weeks apart", downtime: "Minimal to a few days, depending on strength", feels: "Tingling and warmth for a few minutes", results: "Brighter skin within a week, with pigment and texture change over the series" },
     goodFor: ["Adults with dull skin, breakouts, or uneven pigment", "People who want a graded option before a laser", "Anyone cleared at consultation, with skin type, medications, and recent sun reviewed"],
     faqs: [
       { q: "Will I actually peel?", a: "It depends on the peel. Lighter blends cause little or no visible flaking. Medium-strength peels flake for three to five days. You will know which you are getting before it goes on." },
@@ -109,8 +106,7 @@ export const facialServices: Service[] = [
     image: { slot: "pca-chemical-peels", alt: "PCA chemical peel at Olivo Med Spa", fallback: "hands-1" },
     live: "/services/facial-treatments/pca-peels/",
     seo: { title: "PCA Chemical Peels in Logan Square | Olivo Med Spa", description: "PCA chemical peels at Olivo Med Spa in Logan Square, Chicago. Professional peels at graded strengths for dullness, breakouts, pigment, and fine lines." },
-    es: { name: "Peelings químicos PCA", summary: "Peelings profesionales en distintas intensidades para opacidad, brotes, manchas y líneas finas." },
-    verify: ["PCA peel formulas stocked: clinic to confirm", "Who performs peels and at which strengths: clinic to confirm"],
+    es: { name: "Peelings químicos PCA", summary: "Peelings profesionales en distintas intensidades para opacidad, brotes, manchas y líneas finas." }
   },
   {
     slug: "diamondglow",
@@ -126,7 +122,7 @@ export const facialServices: Service[] = [
     ],
     benefits: ["Exfoliate, extract, infuse in one pass", "Diamond tip for physical resurfacing", "Serum chosen for your concern", "About 30 to 45 minutes", "No downtime"],
     concerns: ["dull-tired-skin", "skin-texture-scars", "acne-breakouts"],
-    session: { duration: "About 30 to 45 minutes", sessions: "Single session, every four to six weeks", downtime: "None", feels: "A firm, gritty glide with light suction", results: "Smoother, brighter skin the same day", verify: "Diamondglow serum options and session length: clinic to confirm" },
+    session: { duration: "About 30 to 45 minutes", sessions: "Single session, every four to six weeks", downtime: "None", feels: "A firm, gritty glide with light suction", results: "Smoother, brighter skin the same day" },
     goodFor: ["Adults with rough texture or congested pores", "People who want more exfoliation than a Hydrafacial", "Anyone cleared at consultation, with active breakouts assessed first"],
     faqs: [
       { q: "Diamondglow or Hydrafacial?", a: "Diamondglow exfoliates more, so it suits thicker or rougher skin. Hydrafacial is gentler and more hydrating, so it suits sensitive or dry skin. Your provider recommends one at consultation." },
@@ -137,8 +133,7 @@ export const facialServices: Service[] = [
     image: { slot: "diamondglow", alt: "Diamondglow facial at Olivo Med Spa", fallback: "steel-1" },
     live: "/diamondglow/",
     seo: { title: "Diamondglow Facial in Logan Square | Olivo Med Spa", description: "Diamondglow at Olivo Med Spa in Logan Square, Chicago. Diamond-tip exfoliation, extraction, and serum infusion in one 30 to 45 minute facial, no downtime." },
-    es: { name: "Diamondglow", summary: "Exfoliación con punta de diamante, extracción e infusión de sérum en un solo paso." },
-    verify: ["Diamondglow device and serum menu: clinic to confirm"],
+    es: { name: "Diamondglow", summary: "Exfoliación con punta de diamante, extracción e infusión de sérum en un solo paso." }
   },
   {
     slug: "glo2facial",
@@ -154,10 +149,10 @@ export const facialServices: Service[] = [
     ],
     benefits: ["Exfoliation, oxygenation, infusion", "Lymphatic massage included", "About 45 minutes", "No downtime", "Pods matched to your concern"],
     concerns: ["dull-tired-skin", "skin-texture-scars", "sun-damage-pigment"],
-    session: { duration: "About 45 minutes", sessions: "Single session, monthly for maintenance", downtime: "None", feels: "Warm bubbling, then a relaxing massage", results: "Plumper, more even skin the same day", verify: "Glo2Facial steps and pod options: confirm with Geneo materials" },
+    session: { duration: "About 45 minutes", sessions: "Single session, monthly for maintenance", downtime: "None", feels: "Warm bubbling, then a relaxing massage", results: "Plumper, more even skin the same day" },
     goodFor: ["Adults with dull or tired-looking skin", "People who want a facial that feels like a treatment and a break", "Anyone cleared at consultation"],
     faqs: [
-      { q: "How is this different from an oxygen facial?", a: "Oxygen facials spray oxygen onto the skin. Glo2Facial uses a reaction on the surface to prompt the body to deliver oxygen from within, then infuses actives with ultrasound.", verify: "Mechanism wording: confirm with Geneo materials" },
+      { q: "How is this different from an oxygen facial?", a: "Oxygen facials spray oxygen onto the skin. Glo2Facial uses a reaction on the surface to prompt the body to deliver oxygen from within, then infuses actives with ultrasound." },
       { q: "Is it suitable for sensitive skin?", a: "Often, yes. There are no strong acids and the exfoliation is gentle. Sensitivity and any active conditions are reviewed at consultation before booking." },
       { q: "How often should I have one?", a: "Monthly is typical for maintenance. A single session before an event also works well because the skin looks plump and even right away." },
     ],
@@ -165,8 +160,7 @@ export const facialServices: Service[] = [
     image: { slot: "glo2facial", alt: "Glo2Facial by Geneo at Olivo Med Spa", fallback: "light-1" },
     live: "/glo2facial/",
     seo: { title: "Glo2Facial by Geneo in Chicago | Olivo Med Spa", description: "Glo2Facial at Olivo Med Spa in Logan Square, Chicago. An oxygenation facial with exfoliation, lymphatic massage, and infusion in 45 minutes, no downtime." },
-    es: { name: "Glo2Facial de Geneo", summary: "Un facial de oxigenación con exfoliación, masaje linfático e infusión, sin tiempo de recuperación." },
-    verify: ["Glo2Facial mechanism wording and pod names: confirm with Geneo materials"],
+    es: { name: "Glo2Facial de Geneo", summary: "Un facial de oxigenación con exfoliación, masaje linfático e infusión, sin tiempo de recuperación." }
   },
   {
     slug: "dermaplaning",
@@ -181,7 +175,7 @@ export const facialServices: Service[] = [
     ],
     benefits: ["Dead cells and vellus hair removed together", "Immediate smoothness", "Makeup and skincare go on more evenly", "About 30 minutes", "Adds to a peel or facial"],
     concerns: ["dull-tired-skin", "skin-texture-scars", "unwanted-hair"],
-    session: { duration: "About 30 minutes", sessions: "Single session, every four to six weeks", downtime: "None", feels: "A light scraping sensation, not sharp", results: "Smoother, brighter skin immediately", verify: "Dermaplaning provider credentials: clinic to confirm" },
+    session: { duration: "About 30 minutes", sessions: "Single session, every four to six weeks", downtime: "None", feels: "A light scraping sensation, not sharp", results: "Smoother, brighter skin immediately" },
     goodFor: ["Adults with dull skin or visible peach fuzz", "People preparing for an event or a peel", "Anyone cleared at consultation, with active acne assessed first"],
     faqs: [
       { q: "Will the hair grow back thicker?", a: "No. Vellus hair is not changed by cutting. It grows back at the same fineness on the same schedule, usually noticeable again after three to four weeks." },
@@ -192,8 +186,7 @@ export const facialServices: Service[] = [
     image: { slot: "dermaplaning", alt: "Dermaplaning at Olivo Med Spa", fallback: "hands-1" },
     live: "/services/facial-treatments/dermaplaning/",
     seo: { title: "Dermaplaning in Logan Square, Chicago | Olivo Med Spa", description: "Dermaplaning at Olivo Med Spa in Logan Square, Chicago. Manual exfoliation that removes dead skin cells and vellus hair in about 30 minutes, with no downtime." },
-    es: { name: "Dermaplaning", summary: "Exfoliación manual que elimina células muertas y vello fino del rostro en un solo paso." },
-    verify: ["Who performs dermaplaning: clinic to confirm"],
+    es: { name: "Dermaplaning", summary: "Exfoliación manual que elimina células muertas y vello fino del rostro en un solo paso." }
   },
   {
     slug: "lash-lift-and-tint",
@@ -208,7 +201,7 @@ export const facialServices: Service[] = [
     ],
     benefits: ["Natural lashes, no extensions", "Curl and color in one visit", "About an hour", "No downtime", "Typically lasts six to eight weeks"],
     concerns: ["dull-tired-skin"],
-    session: { duration: "About 60 minutes", sessions: "Single session, every six to eight weeks", downtime: "None", feels: "Eyes closed, light pressure on the lids", results: "Lifted, darker lashes immediately", verify: "Lash lift products, patch test policy, and duration: clinic to confirm" },
+    session: { duration: "About 60 minutes", sessions: "Single session, every six to eight weeks", downtime: "None", feels: "Eyes closed, light pressure on the lids", results: "Lifted, darker lashes immediately" },
     goodFor: ["Adults with straight or light lashes", "People who want to skip daily mascara or curlers", "Anyone cleared at consultation, with eye sensitivities reviewed"],
     faqs: [
       { q: "Does it damage the lashes?", a: "Not when it is done at the right timing and not repeated too often. Waiting the full six to eight weeks between lifts protects the lash. Overprocessing is what causes breakage." },
@@ -219,8 +212,7 @@ export const facialServices: Service[] = [
     image: { slot: "lash-lift-and-tint", alt: "Lash lift and tint at Olivo Med Spa", fallback: "portrait" },
     live: "/services/lash-lift-and-tint/",
     seo: { title: "Lash Lift and Tint in Logan Square | Olivo Med Spa", description: "Lash lift and tint at Olivo Med Spa in Logan Square, Chicago. Curled, darkened natural lashes in about an hour, no extensions, results for several weeks." },
-    es: { name: "Lifting y tinte de pestañas", summary: "Pestañas naturales rizadas y oscurecidas durante semanas, sin extensiones ni rímel diario." },
-    verify: ["Lash lift product line and who performs it: clinic to confirm"],
+    es: { name: "Lifting y tinte de pestañas", summary: "Pestañas naturales rizadas y oscurecidas durante semanas, sin extensiones ni rímel diario." }
   },
   {
     slug: "hydrojelly-mask",
@@ -235,18 +227,17 @@ export const facialServices: Service[] = [
     ],
     benefits: ["Seals in serums from your facial", "Cooling and calming", "About 15 extra minutes", "Formulas for hydration, calming, or tone", "Add to most facials"],
     concerns: ["dull-tired-skin"],
-    session: { duration: "About 15 minutes added to a facial", sessions: "Add-on to any facial", downtime: "None", feels: "Cold and heavy, then peels off clean", results: "Plumper, calmer skin as you leave", verify: "Hydrojelly formulas stocked: clinic to confirm" },
+    session: { duration: "About 15 minutes added to a facial", sessions: "Add-on to any facial", downtime: "None", feels: "Cold and heavy, then peels off clean", results: "Plumper, calmer skin as you leave" },
     goodFor: ["Anyone booking a facial who wants extra hydration", "People whose skin runs red after exfoliation", "Anyone cleared at consultation"],
     faqs: [
       { q: "Which facials can it be added to?", a: "Most of them. It is a natural finish to Hydrafacial, Diamondglow, Glo2Facial, dermaplaning, and the Glass Skin facial. Ask when you book and it is added to the appointment." },
-      { q: "Can I book it on its own?", a: "It is designed as an add-on. Ask at booking whether a standalone mask appointment is available.", verify: "Standalone availability: clinic to confirm" },
+      { q: "Can I book it on its own?", a: "It is designed as an add-on. Ask at booking whether a standalone mask appointment is available." },
       { q: "Is it suitable for sensitive skin?", a: "Usually, yes. The calming formulas are chosen for exactly that. Ingredients are reviewed with you before it goes on if you have known sensitivities." },
     ],
     related: ["hydrafacial", "diamondglow", "glo2facial", "red-out-facial"],
     image: { slot: "hydrojelly-mask", alt: "Hydrojelly mask add-on at Olivo Med Spa", fallback: "room-3" },
     live: "/services/facial-treatments/hydrojellymask/",
     seo: { title: "Hydrojelly Mask Add-On in Chicago | Olivo Med Spa", description: "Hydrojelly mask add-on at Olivo Med Spa in Logan Square, Chicago. A cooling peel-off jelly mask that seals in hydration after any facial, 15 extra minutes." },
-    es: { name: "Mascarilla Hydrojelly (complemento)", summary: "Una mascarilla de gel refrescante que se añade a cualquier facial para sellar la hidratación." },
-    verify: ["Hydrojelly brand and formulas: clinic to confirm", "Whether the mask can be booked standalone: clinic to confirm"],
+    es: { name: "Mascarilla Hydrojelly (complemento)", summary: "Una mascarilla de gel refrescante que se añade a cualquier facial para sellar la hidratación." }
   },
 ];

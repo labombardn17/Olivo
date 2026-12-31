@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import { categories, site } from "@/content/site";
 import { ui, type Lang } from "@/content/ui";
 import { localizeCategory } from "@/lib/localize";
-import { Verify } from "@/lib/verify";
 import { Phone } from "@/components/functional/Icons";
 
 /** Composes a text message to the clinic. Nothing is sent to a server; the phone's messaging app opens with the note written. */
@@ -42,7 +41,7 @@ export function TextComposer({ lang = "en" }: { lang?: Lang }) {
         <button type="button" onClick={copy} className="btn btn-outline">{copied ? t.copied : t.copy}</button>
         <a href={site.phoneTel} className="btn btn-outline"><Phone />{t.callInstead}</a>
       </div>
-      <p className="mt-4 text-[0.8125rem] text-ink-2">{t.note}<Verify note={site.smsVerify} /></p>
+      <p className="mt-4 text-[0.8125rem] text-ink-2">{t.note}</p>
     </form>
   );
 }

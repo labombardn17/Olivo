@@ -61,5 +61,4 @@ export const doctorEs = {
     "Con licencia desde 2007, más de 15 años ejerciendo la medicina",
     "Fundadora, Olivo Medical Wellness Center",
   ] as string[],
-  boardLine: "Certificada en medicina estética por el American Board of Aesthetic Medicine",
 };

@@ -11,7 +11,6 @@ import { Stagger } from "@/components/site/Motion";
 import { Crumbs, CtaBand, LinkCard } from "@/components/site/Blocks";
 import { JsonLd } from "@/components/site/JsonLd";
 import { breadcrumbs } from "@/lib/schema";
-import { Verify } from "@/lib/verify";
 import { Phone, Pin } from "@/components/functional/Icons";
 
 export function AreaTemplate({ a: raw, lang = "en" }: { a: Area; lang?: Lang }) {
@@ -31,7 +30,6 @@ export function AreaTemplate({ a: raw, lang = "en" }: { a: Area; lang?: Lang }) 
             <h1 className="display-xl mt-3 balance">{p.title(a.name, a.travel)}</h1>
             <p className="lede mt-5 max-w-[50ch]">{a.intro[0]}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row"><a href={L(site.booking)} className="btn btn-primary">{t.nav.bookConsult}</a><a href={site.directionsUrl} target="_blank" rel="noopener noreferrer" className="btn btn-outline">{p.directions}</a></div>
-            {a.verify?.map((v) => <Verify key={v} note={v} />)}
           </div>
           <a href={site.directionsUrl} target="_blank" rel="noopener noreferrer"><MapPlaceholder className="img-frame aspect-[4/3] shadow-[var(--shadow-card-hover)]" /><span className="sr-only">{t.home.mapLabel}</span></a>
         </div>
@@ -51,7 +49,7 @@ export function AreaTemplate({ a: raw, lang = "en" }: { a: Area; lang?: Lang }) 
           </Reveal>
           <Reveal delay={0.1}>
             <h2 className="section-title">{p.bookMost(a.name)}</h2>
-            <p className="mt-3 text-[0.9375rem] text-ink-2"><Verify note="'book most' by neighborhood is illustrative; clinic to confirm or reword" />{p.popular}</p>
+            <p className="mt-3 text-[0.9375rem] text-ink-2">{p.popular}</p>
             <Stagger as="ul" className="mt-8 grid gap-4">{list.map((s) => (<li key={s.slug}><LinkCard lang={lang} href={`/treatments/${s.slug}`} title={s.name} line={s.headline} meta={s.tag} /></li>))}</Stagger>
             <Link href={L("/treatments")} className="link-arrow mt-6 text-[0.9375rem]">{p.allTreatments}</Link>
           </Reveal>

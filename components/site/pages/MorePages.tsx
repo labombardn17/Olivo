@@ -16,7 +16,6 @@ import { Crumbs, CtaBand, FaqList, Steps } from "@/components/site/Blocks";
 import { JsonLd } from "@/components/site/JsonLd";
 import { breadcrumbs, faqSchema } from "@/lib/schema";
 import { buildMeta } from "@/lib/meta";
-import { Verify } from "@/lib/verify";
 import { Check } from "@/components/functional/Icons";
 
 export const quizMeta = (lang: Lang) => buildMeta(lang === "es"
@@ -40,7 +39,7 @@ export const patientsMeta = (lang: Lang) => buildMeta(lang === "es"
 
 export function ForPatientsPage({ lang }: { lang: Lang }) {
   const t = ui(lang); const p = t.pages.patients; const { forPatients } = patientsFor(lang); const L = (x: string) => href(lang, x);
-  const { intro, firstVisit, firstVisitVerify, bring, policies, aftercare, aftercareNote, faqs } = forPatients;
+  const { intro, firstVisit, bring, policies, aftercare, aftercareNote, faqs } = forPatients;
   return (
     <>
       <JsonLd data={[faqSchema(faqs), breadcrumbs([{ name: t.blocks.home, path: L("/") }, { name: p.crumb, path: L("/for-patients") }])]} />
@@ -49,14 +48,14 @@ export function ForPatientsPage({ lang }: { lang: Lang }) {
         <Photo slot="visit" fallback="room-3" alt="Olivo Med Spa" lang={lang} className="img-frame aspect-[4/3] shadow-[var(--shadow-card-hover)]" />
       </div></section>
       <section className="py-20 md:py-24"><div className="container-x grid gap-12 lg:grid-cols-2 lg:gap-20">
-        <Reveal><Steps lang={lang} title={p.howTitle} steps={firstVisit} /><p className="mt-4 text-[0.8125rem] text-ink-2"><Verify note={firstVisitVerify} />{p.plansVary}</p></Reveal>
+        <Reveal><Steps lang={lang} title={p.howTitle} steps={firstVisit} /><p className="mt-4 text-[0.8125rem] text-ink-2">{p.plansVary}</p></Reveal>
         <Reveal delay={0.1}><h2 className="section-title">{p.bring}</h2><ul className="mt-8 space-y-3">{bring.map((b) => (<li key={b} className="flex items-start gap-3"><Check className="mt-1 h-4 w-4 shrink-0 text-accent-text" />{b}</li>))}</ul><div className="card-2 mt-8 p-6"><p className="font-semibold">{p.late}</p><p className="mt-1 text-[0.9375rem] text-ink-2">{p.lateLine(site.phoneDisplay)}</p></div></Reveal>
       </div></section>
       <section className="bg-ground-2 py-20 md:py-24"><div className="container-x"><Reveal className="max-w-2xl"><p className="kicker">{p.policiesKicker}</p><h2 className="section-title mt-3">{p.policiesTitle}</h2></Reveal>
-        <Stagger className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">{policies.map((x) => (<div key={x.title} className="card p-6"><h3 className="font-display text-[1.4rem] leading-tight">{x.title}</h3><ul className="mt-3 space-y-2 text-[0.9375rem] text-ink-2">{x.lines.map((l) => <li key={l}>{l}</li>)}</ul><Verify note={x.verify} /></div>))}</Stagger>
+        <Stagger className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">{policies.map((x) => (<div key={x.title} className="card p-6"><h3 className="font-display text-[1.4rem] leading-tight">{x.title}</h3><ul className="mt-3 space-y-2 text-[0.9375rem] text-ink-2">{x.lines.map((l) => <li key={l}>{l}</li>)}</ul></div>))}</Stagger>
       </div></section>
       <section id="aftercare" className="py-20 md:py-24"><div className="container-x"><Reveal className="max-w-2xl"><p className="kicker">{p.aftercareKicker}</p><h2 className="section-title mt-3">{p.aftercareTitle}</h2><p className="section-sub mt-4">{aftercareNote}</p></Reveal>
-        <Stagger className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">{aftercare.map((a) => (<div key={a.category} className="card flex h-full flex-col p-6"><p className="kicker">{localizeCategory(categoryByKey(a.category), lang).name}</p><h3 className="font-display mt-2 text-[1.35rem] leading-tight">{a.title}</h3><ul className="mt-3 flex-1 space-y-2 text-[0.9375rem] text-ink-2">{a.lines.map((l) => <li key={l} className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />{l}</li>)}</ul><Verify note={a.verify} /><Link href={L(`/treatments/${a.category}`)} className="link-arrow mt-4 text-[0.875rem]">{p.inCategory}</Link></div>))}</Stagger>
+        <Stagger className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">{aftercare.map((a) => (<div key={a.category} className="card flex h-full flex-col p-6"><p className="kicker">{localizeCategory(categoryByKey(a.category), lang).name}</p><h3 className="font-display mt-2 text-[1.35rem] leading-tight">{a.title}</h3><ul className="mt-3 flex-1 space-y-2 text-[0.9375rem] text-ink-2">{a.lines.map((l) => <li key={l} className="flex gap-3"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />{l}</li>)}</ul><Link href={L(`/treatments/${a.category}`)} className="link-arrow mt-4 text-[0.875rem]">{p.inCategory}</Link></div>))}</Stagger>
       </div></section>
       <FaqList faqs={faqs} title={p.faqTitle} lang={lang} />
       <CtaBand title={p.cta} line={p.ctaLine} sms={p.sms} lang={lang} />
@@ -73,7 +72,7 @@ export function GiftCardsPage({ lang }: { lang: Lang }) {
   return (
     <>
       <section data-hero="" className="bg-ground-2"><div className="container-x grid items-center gap-10 py-10 lg:grid-cols-2 lg:gap-16 lg:py-20">
-        <div><Crumbs lang={lang} items={[{ name: t.blocks.home, href: "/" }, { name: p.crumb }]} /><p className="kicker mt-6">{p.kicker}</p><h1 className="display-xl mt-3 balance">{p.title}</h1><p className="lede mt-5 max-w-[50ch]">{giftCards.intro}</p><div className="mt-8 flex flex-wrap gap-3"><a href={L(site.booking)} className="btn btn-primary">{p.buy}</a><a href={site.sms(p.sms)} className="btn btn-outline">{p.text}</a></div><Verify note={giftCards.verify} /></div>
+        <div><Crumbs lang={lang} items={[{ name: t.blocks.home, href: "/" }, { name: p.crumb }]} /><p className="kicker mt-6">{p.kicker}</p><h1 className="display-xl mt-3 balance">{p.title}</h1><p className="lede mt-5 max-w-[50ch]">{giftCards.intro}</p><div className="mt-8 flex flex-wrap gap-3"><a href={L(site.booking)} className="btn btn-primary">{p.buy}</a><a href={site.sms(p.sms)} className="btn btn-outline">{p.text}</a></div></div>
         <Photo slot="skincare" fallback="light-1" alt={p.crumb} lang={lang} className="img-frame aspect-[4/3] shadow-[var(--shadow-card-hover)]" />
       </div></section>
       <section className="py-20 md:py-24"><div className="container-x grid gap-12 lg:grid-cols-2 lg:gap-20">

@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { site } from "@/content/site";
 import { ui, type Lang } from "@/content/ui";
 import { href } from "@/lib/i18n";
-import { Verify } from "@/lib/verify";
 import { Phone } from "@/components/functional/Icons";
 
 function Chat({ className = "h-5 w-5" }: { className?: string }) {
@@ -34,7 +33,7 @@ export function TextNow({ lang = "en" }: { lang?: Lang }) {
         <a href={site.sms(t.body)} className="btn btn-solid btn-sm" tabIndex={show ? 0 : -1}><Chat className="h-4 w-4" />{t.text}</a>
         <a href={site.phoneTel} className="btn btn-solid btn-sm" tabIndex={show ? 0 : -1}><Phone />{t.call}</a>
         <a href={book} className="btn btn-primary btn-sm" tabIndex={show ? 0 : -1}>{t.book}</a>
-        <Verify note={site.smsVerify} />
+        
       </div>
       <div className={`text-now-mobile fixed inset-x-0 bottom-0 z-[75] md:hidden px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 pointer-events-none transition-all duration-300 ${cls}`} aria-hidden={!show}>
         <div className="pointer-events-auto grid grid-cols-3 gap-1.5 rounded-full text-now p-1.5">

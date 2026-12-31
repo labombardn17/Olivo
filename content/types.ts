@@ -16,7 +16,6 @@ export type CategoryKey =
 export interface Faq {
   q: string;
   a: string;
-  verify?: string;
 }
 
 export interface SessionFacts {
@@ -30,7 +29,6 @@ export interface SessionFacts {
   feels: string;
   /** When people typically notice change. Never a guarantee. */
   results: string;
-  verify?: string;
 }
 
 export interface Service {
@@ -63,8 +61,6 @@ export interface Service {
   live?: string;
   seo: { title: string; description: string };
   es?: { name: string; summary: string };
-  /** Any claim that needs a source before launch. Rendered as HTML comments. */
-  verify?: string[];
 }
 
 export interface Concern {
@@ -79,7 +75,6 @@ export interface Concern {
   faqs: Faq[];
   image: { slot: string; alt: string; fallback: Shot };
   seo: { title: string; description: string };
-  verify?: string[];
 }
 
 export interface Area {
@@ -93,7 +88,6 @@ export interface Area {
   notes: string[];
   popular: string[];
   seo: { title: string; description: string };
-  verify?: string[];
 }
 
 export interface Post {
@@ -106,5 +100,4 @@ export interface Post {
   sections: { h: string; p: string[] }[];
   related: string[];
   seo: { title: string; description: string };
-  verify?: string[];
 }

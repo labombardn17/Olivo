@@ -1,5 +1,4 @@
-import { clinic, devices, featured, footerPolicies, fullMenu, team, teamRoleVerify } from "@/content/olivo";
-import { Verify } from "@/lib/verify";
+import { clinic, devices, featured, footerPolicies, fullMenu, team } from "@/content/olivo";
 
 /** Footer: services, technology, team, book and pay, policies, accessibility, medical director, trademarks. */
 export function SiteFooter({ wordmark }: { wordmark?: React.ReactNode }) {
@@ -11,7 +10,7 @@ export function SiteFooter({ wordmark }: { wordmark?: React.ReactNode }) {
           <p className="mt-4 max-w-[36ch] text-[0.9375rem] leading-relaxed text-ink-2">Physician owned and led since {clinic.founded}. The full BTL and Alma platforms under one roof in Logan Square.</p>
           <p className="mt-4 text-[0.9375rem] text-ink-2">{clinic.address.line1}<br />{clinic.address.city}, {clinic.address.state} {clinic.address.zip}</p>
           <a href={clinic.phoneTel} className="mt-2 inline-block py-1 font-semibold">{clinic.phoneDisplay}</a>
-          <p className="mt-2 text-[0.875rem] text-ink-2">{clinic.hours.placeholder}<Verify note={clinic.hours.verify} /></p>
+          <p className="mt-2 text-[0.875rem] text-ink-2">{clinic.hours.placeholder}</p>
         </div>
         <nav className="md:col-span-2" aria-label="Treatments">
           <h2 className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-ink-2">Treatments</h2>
@@ -29,7 +28,7 @@ export function SiteFooter({ wordmark }: { wordmark?: React.ReactNode }) {
           <h2 className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-ink-2">Team</h2>
           <ul className="mt-4 space-y-2 text-[0.9375rem]">
             {team.map((t) => <li key={t.name}>{t.name}<span className="block text-[0.8125rem] text-ink-2">{t.role}</span></li>)}
-            <li><Verify note={teamRoleVerify} /></li>
+            <li></li>
           </ul>
         </div>
         <div className="md:col-span-2">
@@ -37,7 +36,7 @@ export function SiteFooter({ wordmark }: { wordmark?: React.ReactNode }) {
           <ul className="mt-4 space-y-2 text-[0.9375rem]">
             <li><a href={clinic.booking} target="_blank" rel="noopener noreferrer" className="hover:underline underline-offset-4">Book on Vagaro</a></li>
             <li>{clinic.financing.line}</li>
-            <li><a href="#follow" className="hover:underline underline-offset-4">Instagram {clinic.instagram.handle}</a><Verify note={clinic.instagram.verify} /></li>
+            <li><a href="#follow" className="hover:underline underline-offset-4">Instagram {clinic.instagram.handle}</a></li>
           </ul>
           <h2 className="mt-8 text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-ink-2">Policies</h2>
           <ul className="mt-4 space-y-2 text-[0.9375rem]">
@@ -49,7 +48,7 @@ export function SiteFooter({ wordmark }: { wordmark?: React.ReactNode }) {
         <details className="mb-4">
           <summary className="cursor-pointer font-semibold">Full treatment menu</summary>
           <ul className="mt-3 columns-2 gap-6 sm:columns-3 lg:columns-4">
-            {fullMenu.map((m) => <li key={m.name}>{m.name}{m.verify && <Verify note={m.verify} />}</li>)}
+            {fullMenu.map((m) => <li key={m.name}>{m.name}</li>)}
           </ul>
         </details>
         <div className="grid gap-2 md:grid-cols-2">

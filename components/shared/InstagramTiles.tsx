@@ -1,5 +1,4 @@
 import { clinic } from "@/content/olivo";
-import { Verify } from "@/lib/verify";
 
 /** Four or six placeholder tiles and the handle. No embed. */
 export function InstagramTiles({ count = 6, className = "", tileClassName = "" }: { count?: 4 | 6; className?: string; tileClassName?: string }) {
@@ -12,7 +11,7 @@ export function InstagramTiles({ count = 6, className = "", tileClassName = "" }
       </ul>
       <p className="mt-3 text-[13px] text-ink-2">
         <a href="#follow" className="u-draw text-ink">{clinic.instagram.handle}</a> on Instagram. Tiles are placeholders.
-        <Verify note={clinic.instagram.verify} />
+        
       </p>
     </div>
   );

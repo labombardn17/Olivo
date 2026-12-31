@@ -26,8 +26,7 @@ export const postsMore: Post[] = [
       ] },
     ],
     related: ["emsculpt-neo", "exion-body", "glp-1-weight-management"],
-    seo: { title: "Emsculpt Neo vs. Exion for Body | Olivo Med Spa", description: "How Olivo Med Spa in Logan Square, Chicago decides between Emsculpt Neo for muscle and fat and Exion for skin tightening, and when both are used in sequence." },
-    verify: ["Exion for body energy description (radiofrequency plus targeted ultrasound): confirm against BTL materials", "Series counts and spacing for both devices: confirm BTL protocols", "Sequencing Emsculpt Neo before Exion and not same day on the same area: physician to approve", "Collagen and elastin response statement: physician to approve"],
+    seo: { title: "Emsculpt Neo vs. Exion for Body | Olivo Med Spa", description: "How Olivo Med Spa in Logan Square, Chicago decides between Emsculpt Neo for muscle and fat and Exion for skin tightening, and when both are used in sequence." }
   },
   {
     slug: "opus-plasma-vs-co2-choosing-your-resurfacing-depth",
@@ -52,8 +51,7 @@ export const postsMore: Post[] = [
       ] },
     ],
     related: ["opus-plasma", "co2-fractional-laser", "erbium-resurfacing"],
-    seo: { title: "Opus Plasma vs. CO2 Resurfacing | Olivo Med Spa", description: "Opus Plasma and CO2 fractional laser compared on depth, downtime, and what each is used for, from the physician-led team at Olivo Med Spa in Logan Square." },
-    verify: ["Opus Plasma mechanism (charged pins, ionized air, plasma channels): confirm against Alma materials", "Opus Plasma recovery of a few days: physician to approve", "CO2 downtime of about a week and pinkness for several weeks: physician to approve", "Darker skin tone caution with heat-based resurfacing: physician to approve"],
+    seo: { title: "Opus Plasma vs. CO2 Resurfacing | Olivo Med Spa", description: "Opus Plasma and CO2 fractional laser compared on depth, downtime, and what each is used for, from the physician-led team at Olivo Med Spa in Logan Square." }
   },
   {
     slug: "botox-cosmetic-vs-xeomin-what-is-actually-different",
@@ -77,8 +75,7 @@ export const postsMore: Post[] = [
       ] },
     ],
     related: ["botox-and-xeomin", "dermal-fillers", "emface"],
-    seo: { title: "Botox Cosmetic vs. Xeomin | Olivo Med Spa", description: "Botox Cosmetic and Xeomin are both neuromodulators. What differs in the vial, why some clinicians care, and why Olivo Med Spa in Chicago carries both." },
-    verify: ["Accessory protein and purified form description: confirm against Merz and Allergan labeling", "Xeomin room temperature storage before reconstitution: confirm against Merz labeling", "Antibody formation discussion: physician to approve wording", "Units not interchangeable between neuromodulators: physician to approve", "Areas of use: keep 'used for' language and confirm each product's labeled indications"],
+    seo: { title: "Botox Cosmetic vs. Xeomin | Olivo Med Spa", description: "Botox Cosmetic and Xeomin are both neuromodulators. What differs in the vial, why some clinicians care, and why Olivo Med Spa in Chicago carries both." }
   },
   {
     slug: "hydrafacial-vs-chemical-peel-which-one-this-month",
@@ -102,8 +99,7 @@ export const postsMore: Post[] = [
       ] },
     ],
     related: ["hydrafacial", "pca-chemical-peels", "opus-plasma"],
-    seo: { title: "Hydrafacial vs. Chemical Peel | Olivo Med Spa", description: "How Olivo Med Spa in Logan Square, Chicago matches Hydrafacial and PCA chemical peels to your skin goals and calendar, including downtime and timing." },
-    verify: ["Peel downtime range and series spacing: physician to approve", "Seasonal guidance on peels and sun exposure: physician to approve", "Isotretinoin, cold sore history, and recent resurfacing as planning factors: physician to approve", "Hydrafacial four to six week rhythm: physician to approve"],
+    seo: { title: "Hydrafacial vs. Chemical Peel | Olivo Med Spa", description: "How Olivo Med Spa in Logan Square, Chicago matches Hydrafacial and PCA chemical peels to your skin goals and calendar, including downtime and timing." }
   },
   {
     slug: "laser-hair-removal-how-to-prepare-and-what-to-expect",
@@ -128,8 +124,7 @@ export const postsMore: Post[] = [
       ] },
     ],
     related: ["laser-hair-removal", "hydrafacial", "miradry"],
-    seo: { title: "Laser Hair Removal: Prep and Expectations | Olivo Med Spa", description: "How to prepare for laser hair removal, what a session feels like, how sessions are spaced, and how skin tone is assessed at Olivo Med Spa in Chicago." },
-    verify: ["Shaving within twenty-four hours and no waxing for several weeks: physician to approve", "Sun and self-tanner avoidance window: physician to approve", "Session spacing by area: physician to approve", "Statements on darker skin tones and wavelength, and on light, gray, or red hair: physician to approve", "Photosensitizing medication caution: physician to approve"],
+    seo: { title: "Laser Hair Removal: Prep and Expectations | Olivo Med Spa", description: "How to prepare for laser hair removal, what a session feels like, how sessions are spaced, and how skin tone is assessed at Olivo Med Spa in Chicago." }
   },
   {
     slug: "emface-the-needle-free-option-explained",
@@ -152,8 +147,7 @@ export const postsMore: Post[] = [
       ] },
     ],
     related: ["emface", "botox-and-xeomin", "exion-face"],
-    seo: { title: "Emface: The Needle-Free Option | Olivo Med Spa", description: "How Emface combines synchronized radiofrequency and facial muscle stimulation in a four session series, and who asks for it. Olivo Med Spa, Chicago." },
-    verify: ["Emface energy description (synchronized radiofrequency plus facial muscle stimulation): confirm against BTL materials", "Four sessions about a week apart and twenty minute session length: confirm BTL protocol", "Contraindications named (implants, pregnancy): confirm against BTL guidance", "Combination with neuromodulators and after resurfacing: physician to approve"],
+    seo: { title: "Emface: The Needle-Free Option | Olivo Med Spa", description: "How Emface combines synchronized radiofrequency and facial muscle stimulation in a four session series, and who asks for it. Olivo Med Spa, Chicago." }
   },
   {
     slug: "medical-weight-management-what-a-physician-led-program-looks-like",
@@ -177,8 +171,7 @@ export const postsMore: Post[] = [
       ] },
     ],
     related: ["glp-1-weight-management", "hormone-therapy", "emsculpt-neo", "iv-therapy"],
-    seo: { title: "Physician-Led Weight Management | Olivo Med Spa", description: "What a physician-led weight management program involves: consultation, labs, the tools a physician may consider, and monitoring. Olivo Med Spa, Chicago." },
-    verify: ["Conditions listed as associated with weight: physician to approve", "Lab panel contents: physician to specify and approve", "GLP-1 medications described as one category a physician may consider: physician to approve all wording", "Screening, side effect, and monitoring statements for GLP-1 medications: physician to approve against current prescribing information", "Follow-up interval and monitoring description: physician to approve", "Tapering and maintenance statement: physician to approve", "Practicing medicine since 2007: confirm against content/clinic.ts"],
+    seo: { title: "Physician-Led Weight Management | Olivo Med Spa", description: "What a physician-led weight management program involves: consultation, labs, the tools a physician may consider, and monitoring. Olivo Med Spa, Chicago." }
   },
   {
     slug: "skincare-routines-alastin-zo-skinbetter-how-the-clinic-chooses",
@@ -201,7 +194,6 @@ export const postsMore: Post[] = [
       ] },
     ],
     related: ["hydrafacial", "pca-chemical-peels", "co2-fractional-laser"],
-    seo: { title: "How the Clinic Chooses Your Skincare | Olivo Med Spa", description: "How Olivo Med Spa in Logan Square, Chicago matches Alastin, ZO Skin Health, and Skinbetter Science to your skin after a consultation and builds a routine." },
-    verify: ["Line descriptions for Alastin, ZO Skin Health, and Skinbetter Science: confirm against each manufacturer's published positioning", "Higher concentration of actives in dispensed skincare: physician to approve general statement", "Pre-procedure use of Alastin before resurfacing: physician to approve", "Prescription-strength steps in ZO Skin Health programs: confirm wording"],
+    seo: { title: "How the Clinic Chooses Your Skincare | Olivo Med Spa", description: "How Olivo Med Spa in Logan Square, Chicago matches Alastin, ZO Skin Health, and Skinbetter Science to your skin after a consultation and builds a routine." }
   },
 ];

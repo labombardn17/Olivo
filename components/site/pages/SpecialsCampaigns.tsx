@@ -4,7 +4,6 @@ import { site } from "@/content/site";
 import type { Lang } from "@/content/ui";
 import { activeCampaigns, chicagoToday, type Campaign, type Offer, type Per, type PriceRow } from "@/content/specials";
 import { href } from "@/lib/i18n";
-import { Verify } from "@/lib/verify";
 import { Arrow } from "@/components/functional/Icons";
 
 const words = {
@@ -53,7 +52,7 @@ function OfferCard({ o, lang }: { o: Offer; lang: Lang }) {
           </div>
         ))}
       </div>
-      {o.verify && <Verify note={o.verify} />}
+      
       <div className="mt-6 flex flex-wrap items-center gap-4">
         <a href={href(lang, site.booking)} className="btn btn-primary btn-sm">{w.book}</a>
         {o.href && <Link href={href(lang, o.href)} className="link-arrow text-[0.875rem]">{w.about(o.name[lang])} <Arrow /></Link>}
@@ -81,7 +80,7 @@ function MenuItem({ o, lang }: { o: Offer; lang: Lang }) {
           <dl>{t.rows.map((r, j) => <Row key={j} r={r} lang={lang} />)}</dl>
         </div>
       ))}
-      {o.verify && <Verify note={o.verify} />}
+      
     </li>
   );
 }
@@ -124,7 +123,7 @@ export function SpecialsCampaigns({ lang }: { lang: Lang }) {
               <p className="kicker">{dateRange(c, lang)}</p>
               <h2 id={`sp-${c.id}`} className="section-title mt-2 balance">{c.title[lang]}</h2>
               {c.note && <p className="mt-2 text-ink-2">{c.note[lang]}</p>}
-              {c.verify && <Verify note={c.verify} />}
+              
             </div>
             {daysLeft(c.until, today) <= 14 && <span className="pill">{w.endsSoon}</span>}
           </div>

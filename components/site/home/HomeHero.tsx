@@ -5,7 +5,6 @@ import { site } from "@/content/site";
 import { ui, type Lang } from "@/content/ui";
 import { href } from "@/lib/i18n";
 import { withBase } from "@/lib/base";
-import { Verify } from "@/lib/verify";
 
 /**
  * Full-bleed hero on the clinic's own film: a 14 second silent loop (drone
@@ -33,7 +32,7 @@ export function HomeHero({ lang = "en" }: { lang?: Lang }) {
             <p className="mt-6 hidden text-[0.875rem] text-[#fff]/85 md:block">
               <a href={site.directionsUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">2550 W. Fullerton Ave</a>
               {" · "}{t.hoursLine}{" · "}<a href={site.phoneTel} className="underline underline-offset-4">{site.phoneDisplay}</a>
-              <Verify note={site.smsVerify} />
+              
             </p>
           </div>
         </div>

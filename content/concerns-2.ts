@@ -48,12 +48,11 @@ export const concernsMore: Concern[] = [
     ],
     treatments: ["miradry", "botox-and-xeomin"],
     faqs: [
-      { q: "Is Miradry a one-time treatment?", a: "Many people are satisfied after one session and some choose a second. Dr. Olivo sets expectations at consultation.", verify: "One versus two sessions: confirm with Miradry clinical guidance" },
-      { q: "Do I need those sweat glands?", a: "The underarms hold a small share of the body's sweat glands, so treating them does not affect your ability to cool down.", verify: "Share of body sweat glands in underarms: confirm with Miradry materials before adding a figure" },
+      { q: "Is Miradry a one-time treatment?", a: "Many people are satisfied after one session and some choose a second. Dr. Olivo sets expectations at consultation." },
+      { q: "Do I need those sweat glands?", a: "The underarms hold a small share of the body's sweat glands, so treating them does not affect your ability to cool down." },
     ],
     image: { slot: "excessive-sweating", alt: "Miradry handpiece detail at Olivo Med Spa", fallback: "steel-1" },
-    seo: { title: "Excessive Sweating and Miradry in Chicago | Olivo Med Spa", description: "Lasting relief from underarm sweating with Miradry, plus wrinkle relaxer options, at Olivo Med Spa in Logan Square, Chicago. Physician-led since 2013." },
-    verify: ["Glands do not regenerate after Miradry: confirm with Miradry materials"],
+    seo: { title: "Excessive Sweating and Miradry in Chicago | Olivo Med Spa", description: "Lasting relief from underarm sweating with Miradry, plus wrinkle relaxer options, at Olivo Med Spa in Logan Square, Chicago. Physician-led since 2013." }
   },
   {
     slug: "unwanted-hair",
@@ -66,7 +65,7 @@ export const concernsMore: Concern[] = [
     ],
     treatments: ["laser-hair-removal", "dermaplaning"],
     faqs: [
-      { q: "How many sessions will I need?", a: "Typically a series of six or more, spaced several weeks apart, then occasional maintenance. It varies with the area and your hair.", verify: "Session count and spacing: confirm with device manufacturer guidance" },
+      { q: "How many sessions will I need?", a: "Typically a series of six or more, spaced several weeks apart, then occasional maintenance. It varies with the area and your hair." },
       { q: "Does it work on darker skin?", a: "Modern lasers can treat a wide range of skin tones with the right wavelength and settings. Dr. Olivo assesses your skin and does a test spot when needed." },
     ],
     image: { slot: "unwanted-hair", alt: "Laser treatment room light at Olivo Med Spa", fallback: "light-1" },
@@ -83,7 +82,7 @@ export const concernsMore: Concern[] = [
     ],
     treatments: ["tattoo-removal", "laser-genesis"],
     faqs: [
-      { q: "How many sessions does removal take?", a: "Commonly somewhere between six and twelve, spaced six to eight weeks apart, depending on the tattoo. Dr. Olivo gives you a range at consultation.", verify: "Session range and spacing: confirm with laser manufacturer guidance" },
+      { q: "How many sessions does removal take?", a: "Commonly somewhere between six and twelve, spaced six to eight weeks apart, depending on the tattoo. Dr. Olivo gives you a range at consultation." },
       { q: "Will it scar?", a: "Scarring is uncommon when settings are appropriate and aftercare is followed. Dr. Olivo reviews your healing history and skin type before treating. If redness or texture lingers after the series, Laser Genesis can help calm it." },
     ],
     image: { slot: "unwanted-tattoos", alt: "Laser handpiece detail at Olivo Med Spa", fallback: "steel-1" },
@@ -118,11 +117,10 @@ export const concernsMore: Concern[] = [
     treatments: ["emsella", "emfemme-360", "emsculpt-neo"],
     faqs: [
       { q: "Is Emsella uncomfortable?", a: "You feel strong tingling and contractions but remain clothed and seated. Most people read or talk through the session." },
-      { q: "How many Emsella sessions are typical?", a: "A common protocol is six sessions over about three weeks, then maintenance as needed.", verify: "Emsella protocol: confirm with BTL guidance" },
+      { q: "How many Emsella sessions are typical?", a: "A common protocol is six sessions over about three weeks, then maintenance as needed." },
     ],
     image: { slot: "pelvic-floor", alt: "Consultation room at Olivo Med Spa", fallback: "room-3" },
-    seo: { title: "Pelvic Floor Strengthening with Emsella | Olivo Med Spa", description: "Emsella pelvic floor strengthening for bladder leaks and weakness, fully clothed and non-invasive, at Olivo Med Spa in Logan Square, Chicago. Physician-led." },
-    verify: ["Emfemme 360 indication wording: confirm against BTL cleared indication before publishing"],
+    seo: { title: "Pelvic Floor Strengthening with Emsella | Olivo Med Spa", description: "Emsella pelvic floor strengthening for bladder leaks and weakness, fully clothed and non-invasive, at Olivo Med Spa in Logan Square, Chicago. Physician-led." }
   },
   {
     slug: "low-energy",

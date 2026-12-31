@@ -11,7 +11,6 @@ import { Stagger } from "@/components/site/Motion";
 import { Crumbs, CtaBand, FaqList } from "@/components/site/Blocks";
 import { JsonLd } from "@/components/site/JsonLd";
 import { breadcrumbs, faqSchema } from "@/lib/schema";
-import { Verify } from "@/lib/verify";
 import { Arrow } from "@/components/functional/Icons";
 
 export function ConcernTemplate({ c: raw, lang = "en" }: { c: Concern; lang?: Lang }) {
@@ -38,10 +37,10 @@ export function ConcernTemplate({ c: raw, lang = "en" }: { c: Concern; lang?: La
       </section>
       <section className="py-20 md:py-24">
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.3fr] lg:gap-20">
-          <Reveal><p className="kicker">{p.howWeThink}</p><div className="prose">{c.intro.map((x) => <p key={x.slice(0, 30)}>{x}</p>)}</div>{c.verify?.map((v) => <Verify key={v} note={v} />)}</Reveal>
+          <Reveal><p className="kicker">{p.howWeThink}</p><div className="prose">{c.intro.map((x) => <p key={x.slice(0, 30)}>{x}</p>)}</div></Reveal>
           <Reveal delay={0.1}>
             <h2 className="section-title">{p.reachFor}</h2>
-            <p className="mt-3 text-[0.9375rem] text-ink-2">{p.order}<Verify note="Treatment-to-concern mapping and order: clinic to confirm" /></p>
+            <p className="mt-3 text-[0.9375rem] text-ink-2">{p.order}</p>
             <Stagger as="ol" className="mt-8 grid gap-4">
               {list.map((s, i) => (<li key={s.slug}><Link href={L(`/treatments/${s.slug}`)} className="card card-link lift flex gap-5 p-5"><span className="font-display text-[2rem] leading-none text-accent-text">0{i + 1}</span><div className="flex-1"><p className="kicker !text-ink-2">{localizeCategory(categoryByKey(s.category), lang).name}</p><h3 className="font-display mt-1 text-[1.5rem] leading-tight">{s.name}</h3><p className="mt-1.5 text-[0.9375rem] leading-relaxed text-ink-2">{s.headline}</p><span className="link-arrow mt-3 text-[0.875rem]">{t.blocks.learnMore} <Arrow /></span></div></Link></li>))}
             </Stagger>

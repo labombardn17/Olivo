@@ -7,7 +7,6 @@ export type ConceptKey = "atelier" | "cinema" | "precision" | "residence" | "cur
 export interface HeadlineVariant {
   /** Plain text. An asterisk pair marks the italic accent word (Cinema). */
   text: string;
-  verify?: string;
 }
 
 export const headlines: Record<ConceptKey, HeadlineVariant[]> = {
@@ -24,7 +23,7 @@ export const headlines: Record<ConceptKey, HeadlineVariant[]> = {
   precision: [
     { text: "Every platform. One physician." },
     { text: "Physician-led and device-complete since 2013" },
-    { text: "We measure what most clinics describe.", verify: "Measurement claim: confirm the clinic documents outcomes" },
+    { text: "We measure what most clinics describe." },
   ],
   residence: [
     { text: "A quiet room on Fullerton where the technology is complete and the doctor is in." },
@@ -34,7 +33,7 @@ export const headlines: Record<ConceptKey, HeadlineVariant[]> = {
   current: [
     { text: "Nine machines. One doctor." },
     { text: "Built different, on Fullerton" },
-    { text: "Dr. Olivo bought the full BTL and Alma platforms so you would not have to go anywhere else.", verify: "Ownership and completeness claim: client to confirm" },
+    { text: "Dr. Olivo bought the full BTL and Alma platforms so you would not have to go anywhere else." },
   ],
 };
 
@@ -75,7 +74,6 @@ export const concepts: { key: ConceptKey; number: string; name: string; line: st
 
 export const sectionCopy = {
   technologyIntro: "Nine platforms, named by brand, in the order the clinic uses them most.",
-  technologyIntroVerify: "'in the order the clinic uses them most' is a framing device; client to confirm or drop",
   concernIntro: "Start with what you would like to change.",
   resultsNote: "Treatment and session count only. No ages, no initials.",
   resultsPlaceholder: "Placeholder frame. Real before and after images require written patient authorization.",
@@ -85,10 +83,8 @@ export const sectionCopy = {
   followIntro: "Follow the clinic",
   visitIntro: "Visit",
   finalCta: "Book a consultation with Dr. Olivo's team.",
-  finalCtaVerify: "'Dr. Olivo's team' phrasing: client to confirm who conducts consultations",
   servicesHeading: "What can we help you with?",
   servicesIntro: "Six ways in. Every treatment is chosen at a consultation and performed under a physician's direction.",
-  servicesIntroVerify: "'performed under a physician's direction': client to confirm",
   technologyHeading: "The full BTL and Alma platforms, under one roof",
   resultsHeading: "Real results, one treatment at a time",
   reviewsHeading: "What patients say",

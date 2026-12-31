@@ -7,4 +7,3 @@ export const testimonials = [
 ] as const;
 
 export const testimonialsNote = "Testimonials as published by patients on olivomedspa.com. Individual experiences vary.";
-export const ratingVerify = "Google rating and review count: supply verified figures before showing a number";

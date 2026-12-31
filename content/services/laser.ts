@@ -16,20 +16,19 @@ export const laserServices: Service[] = [
     ],
     benefits: ["Face and body areas", "Settings matched to skin tone and hair color", "Short sessions, no downtime", "Laser Hair Reduction Club membership available", "Assessed and planned at consultation"],
     concerns: ["unwanted-hair"],
-    session: { duration: "10 to 60 minutes depending on area", sessions: "A series, typically six to eight, four to eight weeks apart", downtime: "None", feels: "A quick snap of heat with each pulse, with cooling between", results: "Hair grows back finer and sparser after each session, with the fullest reduction after the series", verify: "Session count, spacing, device, and wavelengths: clinic to confirm" },
+    session: { duration: "10 to 60 minutes depending on area", sessions: "A series, typically six to eight, four to eight weeks apart", downtime: "None", feels: "A quick snap of heat with each pulse, with cooling between", results: "Hair grows back finer and sparser after each session, with the fullest reduction after the series" },
     goodFor: ["Adults tired of shaving, waxing, or ingrown hairs", "People with dark hair against lighter or darker skin, assessed at consultation", "Anyone cleared at consultation, with recent sun and medications reviewed"],
     faqs: [
       { q: "Will the hair come back?", a: "Most people see a lasting reduction after a full series. Hormones and follicles that were dormant during treatment can produce new growth over time, so occasional maintenance sessions are common. That is what the Laser Hair Reduction Club is for." },
-      { q: "Does it work on darker skin?", a: "Settings differ by skin tone, and the right wavelength matters for darker skin. All skin tones are assessed at consultation and treated only when the device and settings are appropriate for you.", verify: "Device suitability for darker skin types: clinic to confirm" },
+      { q: "Does it work on darker skin?", a: "Settings differ by skin tone, and the right wavelength matters for darker skin. All skin tones are assessed at consultation and treated only when the device and settings are appropriate for you." },
       { q: "How should I prepare?", a: "Shave the area the day before. Avoid waxing, plucking, and sun exposure for several weeks before each session, since the laser needs the follicle in place and untanned skin to work well." },
-      { q: "What is the Laser Hair Reduction Club?", a: "A membership that spreads laser hair removal sessions across the year for people treating multiple areas or maintaining results. Terms are covered at consultation.", verify: "Laser Hair Reduction Club terms: to be supplied" },
+      { q: "What is the Laser Hair Reduction Club?", a: "A membership that spreads laser hair removal sessions across the year for people treating multiple areas or maintaining results. Terms are covered at consultation." },
     ],
     related: ["miradry", "ipl-photofacial", "exion-body"],
     image: { slot: "laser-hair-removal", alt: "Laser hair removal treatment room at Olivo Med Spa", fallback: "room-2" },
     live: "/services/laserlight-treatments/laser-hair-removal/",
     seo: { title: "Laser Hair Removal in Logan Square | Olivo Med Spa", description: "Laser hair removal at Olivo Med Spa in Logan Square, Chicago. A planned series for face and body, all skin tones assessed at consultation. Membership available." },
-    es: { name: "Depilación láser", summary: "Una serie de sesiones para reducir el vello no deseado, con ajustes según tu tono de piel." },
-    verify: ["Laser hair removal device and wavelengths: clinic to confirm", "Laser Hair Reduction Club terms: to be supplied", "Who performs laser hair removal: clinic to confirm"],
+    es: { name: "Depilación láser", summary: "Una serie de sesiones para reducir el vello no deseado, con ajustes según tu tono de piel." }
   },
   {
     slug: "ipl-photofacial",
@@ -45,7 +44,7 @@ export const laserServices: Service[] = [
     ],
     benefits: ["Sun spots, redness, and uneven tone", "Face, neck, chest, and hands", "About twenty to thirty minutes", "Minimal downtime", "Often paired with Laser Genesis"],
     concerns: ["sun-damage-pigment", "dull-tired-skin"],
-    session: { duration: "About 20 to 30 minutes", sessions: "Three sessions, about four weeks apart", downtime: "Minimal", feels: "A snap of heat with each pulse, like a rubber band", results: "Spots darken and lift within a week or two, with tone evening over the series", verify: "IPL device, session count, and spacing: clinic to confirm" },
+    session: { duration: "About 20 to 30 minutes", sessions: "Three sessions, about four weeks apart", downtime: "Minimal", feels: "A snap of heat with each pulse, like a rubber band", results: "Spots darken and lift within a week or two, with tone evening over the series" },
     goodFor: ["Adults with sun spots or freckling on the face, chest, or hands", "People with diffuse redness or flushing", "Anyone cleared at consultation, with skin type and recent sun reviewed"],
     faqs: [
       { q: "IPL or Laser Genesis?", a: "IPL for distinct brown spots and visible vessels. Laser Genesis for diffuse redness, pores, and fine lines with zero downtime. Many people do both. Dr. Olivo decides the order at consultation." },
@@ -57,8 +56,7 @@ export const laserServices: Service[] = [
     image: { slot: "ipl-photofacial", alt: "IPL photofacial at Olivo Med Spa", fallback: "skin-2" },
     live: "/services/laserlight-treatments/ipl-photofacial/",
     seo: { title: "IPL Photofacial in Logan Square | Olivo Med Spa", description: "IPL photofacial at Olivo Med Spa in Logan Square, Chicago. Intense pulsed light for sun spots, redness, and uneven tone, with minimal downtime." },
-    es: { name: "Fotofacial IPL", summary: "Luz pulsada intensa para manchas solares, rojeces y tono desigual, con mínimo tiempo de recuperación." },
-    verify: ["IPL device manufacturer: clinic to confirm", "Who performs IPL: clinic to confirm"],
+    es: { name: "Fotofacial IPL", summary: "Luz pulsada intensa para manchas solares, rojeces y tono desigual, con mínimo tiempo de recuperación." }
   },
   {
     slug: "laser-genesis",
@@ -74,7 +72,7 @@ export const laserServices: Service[] = [
     ],
     benefits: ["Redness, pores, and fine lines", "No downtime, no numbing needed", "About thirty minutes", "Comfortable enough for a lunch break", "Pairs with IPL or peels"],
     concerns: ["fine-lines-wrinkles", "skin-texture-scars", "dull-tired-skin"],
-    session: { duration: "About 30 minutes", sessions: "Four to six sessions, a few weeks apart", downtime: "None", feels: "A gentle, spreading warmth", results: "Gradual change in redness and texture across the series, with the fullest change after it ends", verify: "Laser Genesis device and protocol: clinic to confirm" },
+    session: { duration: "About 30 minutes", sessions: "Four to six sessions, a few weeks apart", downtime: "None", feels: "A gentle, spreading warmth", results: "Gradual change in redness and texture across the series, with the fullest change after it ends" },
     goodFor: ["Adults with diffuse redness or rosacea-type flushing", "People who want texture change with zero downtime", "Anyone cleared at consultation, including those who cannot take time off"],
     faqs: [
       { q: "How does it feel?", a: "Like warm sunlight moving across the skin. No numbing is needed. Some people find it relaxing. Skin may be slightly pink for an hour afterward." },
@@ -86,8 +84,7 @@ export const laserServices: Service[] = [
     image: { slot: "laser-genesis", alt: "Laser Genesis treatment at Olivo Med Spa", fallback: "light-1" },
     live: "/services/injectables-dermal-fillers/lasergenesis/",
     seo: { title: "Laser Genesis in Logan Square, Chicago | Olivo Med Spa", description: "Laser Genesis at Olivo Med Spa in Logan Square, Chicago. A gentle non-ablative laser for redness, pores, and fine lines with no downtime. Book a consultation." },
-    es: { name: "Laser Genesis", summary: "Un láser suave no ablativo para rojeces, poros y líneas finas, sin tiempo de recuperación." },
-    verify: ["Laser Genesis device manufacturer, wavelength, and protocol: clinic to confirm", "Who performs Laser Genesis: clinic to confirm"],
+    es: { name: "Laser Genesis", summary: "Un láser suave no ablativo para rojeces, poros y líneas finas, sin tiempo de recuperación." }
   },
   {
     slug: "tattoo-removal",
@@ -103,7 +100,7 @@ export const laserServices: Service[] = [
     ],
     benefits: ["Full removal or lightening for a cover-up", "Sessions often under twenty minutes", "Spaced six to eight weeks apart", "Black and dark inks respond most readily", "Plan set at consultation"],
     concerns: ["unwanted-tattoos"],
-    session: { duration: "10 to 30 minutes depending on size", sessions: "Multiple sessions, typically six to eight weeks apart", downtime: "Minimal", feels: "Sharp snaps of heat, like a rubber band, eased by cooling and numbing", results: "Gradual fading between sessions as the body clears the ink", verify: "Tattoo removal laser type, session spacing, and ink response: clinic to confirm" },
+    session: { duration: "10 to 30 minutes depending on size", sessions: "Multiple sessions, typically six to eight weeks apart", downtime: "Minimal", feels: "Sharp snaps of heat, like a rubber band, eased by cooling and numbing", results: "Gradual fading between sessions as the body clears the ink" },
     goodFor: ["Adults who want a tattoo gone or lightened for new work", "People who can commit to a series over many months", "Anyone cleared at consultation, with skin type and tattoo history reviewed"],
     faqs: [
       { q: "How many sessions will it take?", a: "It depends on ink color, depth, age, location, and your skin. Professional black tattoos often need fewer sessions than colorful or dense ones. Dr. Olivo gives you a realistic range at consultation." },
@@ -115,8 +112,7 @@ export const laserServices: Service[] = [
     image: { slot: "tattoo-removal", alt: "Laser tattoo removal at Olivo Med Spa", fallback: "steel-1" },
     live: "/services/laserlight-treatments/tattoo-removal/",
     seo: { title: "Laser Tattoo Removal in Chicago | Olivo Med Spa", description: "Laser tattoo removal at Olivo Med Spa in Logan Square, Chicago. A series of sessions spaced weeks apart to fade or remove ink, planned at consultation." },
-    es: { name: "Eliminación de tatuajes con láser", summary: "Eliminación de tatuajes en una serie de sesiones separadas por varias semanas para que el cuerpo elimine la tinta." },
-    verify: ["Tattoo removal laser make and model: clinic to confirm", "Who performs tattoo removal: clinic to confirm"],
+    es: { name: "Eliminación de tatuajes con láser", summary: "Eliminación de tatuajes en una serie de sesiones separadas por varias semanas para que el cuerpo elimine la tinta." }
   },
   {
     slug: "vein-removal",
@@ -132,7 +128,7 @@ export const laserServices: Service[] = [
     ],
     benefits: ["Facial vessels and leg spider veins", "Laser or sclerotherapy, chosen per vessel", "Short sessions, minimal downtime", "Physician assessment before treatment", "Pairs with IPL for diffuse redness"],
     concerns: ["veins-and-moles"],
-    session: { duration: "About 15 to 30 minutes", sessions: "One to three sessions, four to six weeks apart", downtime: "Minimal", feels: "Quick pinpricks of heat or a small injection sting", results: "Vessels fade over several weeks as the body absorbs them", verify: "Vein removal device, sclerotherapy offering, and session spacing: clinic to confirm" },
+    session: { duration: "About 15 to 30 minutes", sessions: "One to three sessions, four to six weeks apart", downtime: "Minimal", feels: "Quick pinpricks of heat or a small injection sting", results: "Vessels fade over several weeks as the body absorbs them" },
     goodFor: ["Adults with visible vessels on the nose or cheeks", "People with spider veins on the thighs, calves, or ankles", "Anyone cleared at consultation, with circulation history reviewed"],
     faqs: [
       { q: "Laser or injection?", a: "Small facial vessels are almost always treated with laser. Leg spider veins can go either way. Larger or deeper ones often respond better to sclerotherapy. Dr. Olivo chooses based on vessel size, depth, and location." },
@@ -144,8 +140,7 @@ export const laserServices: Service[] = [
     image: { slot: "vein-removal", alt: "Spider vein treatment at Olivo Med Spa", fallback: "hands-1" },
     live: "/services/laserlight-treatments/spider-vein-removal/",
     seo: { title: "Spider Vein Removal in Logan Square | Olivo Med Spa", description: "Spider and facial vein removal at Olivo Med Spa in Logan Square, Chicago. Laser or sclerotherapy for small vessels on the face and legs, chosen by a physician." },
-    es: { name: "Eliminación de arañas vasculares y venas faciales", summary: "Tratamiento de pequeños vasos visibles en el rostro y las piernas, con láser o escleroterapia según el caso." },
-    verify: ["Confirm the clinic offers sclerotherapy in addition to laser vein treatment", "Vein laser device: clinic to confirm", "Who performs vein treatment: clinic to confirm"],
+    es: { name: "Eliminación de arañas vasculares y venas faciales", summary: "Tratamiento de pequeños vasos visibles en el rostro y las piernas, con láser o escleroterapia según el caso." }
   },
   {
     slug: "mole-removal",
@@ -161,7 +156,7 @@ export const laserServices: Service[] = [
     ],
     benefits: ["Physician evaluation before any removal", "Suspicious lesions referred for pathology", "Skin tags, cherry angiomas, benign moles", "Numbed, quick, minimal downtime", "Face, neck, and body"],
     concerns: ["veins-and-moles"],
-    session: { duration: "About 15 to 30 minutes including numbing", sessions: "Usually a single visit per lesion", downtime: "Minimal", feels: "A small pinch from the numbing, then pressure", results: "A small scab that resolves over one to two weeks, with the mark fading over months", verify: "Removal methods offered and pathology referral process: clinic to confirm" },
+    session: { duration: "About 15 to 30 minutes including numbing", sessions: "Usually a single visit per lesion", downtime: "Minimal", feels: "A small pinch from the numbing, then pressure", results: "A small scab that resolves over one to two weeks, with the mark fading over months" },
     goodFor: ["Adults with skin tags that catch on clothing or jewelry", "People with a benign mole they would like removed for appearance", "Anyone evaluated at consultation, with any changing or irregular lesion assessed first"],
     faqs: [
       { q: "Will it leave a scar?", a: "Any removal leaves some mark. The goal is a flat, faint one that fades. Technique, location, and your own healing all affect it. Dr. Olivo discusses expectations before removing anything." },
@@ -173,7 +168,6 @@ export const laserServices: Service[] = [
     image: { slot: "mole-removal", alt: "Physician evaluation before mole removal at Olivo Med Spa", fallback: "portrait" },
     live: "/services/laserlight-treatments/mole-removal/",
     seo: { title: "Mole and Skin Tag Removal in Chicago | Olivo Med Spa", description: "Mole and skin tag removal at Olivo Med Spa in Logan Square, Chicago. Physician evaluation first, suspicious lesions sent to pathology, benign ones removed." },
-    es: { name: "Eliminación de lunares y acrocordones", summary: "Eliminación de lunares y acrocordones benignos tras una evaluación médica; cualquier lesión sospechosa se deriva a patología." },
-    verify: ["Removal techniques used (shave, cautery, radiofrequency): clinic to confirm", "Pathology and dermatology referral process: clinic to confirm"],
+    es: { name: "Eliminación de lunares y acrocordones", summary: "Eliminación de lunares y acrocordones benignos tras una evaluación médica; cualquier lesión sospechosa se deriva a patología." }
   },
 ];

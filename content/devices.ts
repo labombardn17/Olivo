@@ -16,7 +16,6 @@ export interface Device {
   downtime: "None" | "Minimal" | "A few days" | "About a week";
   /** Spelled ordinal for Atelier ("The first"). */
   ordinal: string;
-  verify?: string;
   /** Abstract silhouette key for placeholder art. */
   shape: "console" | "arm" | "handpiece" | "chair" | "bed" | "tower";
 }
@@ -40,7 +39,6 @@ export const devices: Device[] = [
     area: "Face",
     downtime: "None",
     ordinal: "The second",
-    verify: "Emface function line: confirm claim wording with BTL materials",
     shape: "arm",
   },
   {
@@ -61,7 +59,6 @@ export const devices: Device[] = [
     area: "Pelvic floor",
     downtime: "None",
     ordinal: "The fourth",
-    verify: "Emsella session length and clothed claim: confirm with BTL materials",
     shape: "chair",
   },
   {
@@ -72,7 +69,6 @@ export const devices: Device[] = [
     area: "Face",
     downtime: "A few days",
     ordinal: "The fifth",
-    verify: "Opus Plasma downtime comparison: confirm with Alma materials",
     shape: "handpiece",
   },
   {
@@ -93,7 +89,6 @@ export const devices: Device[] = [
     area: "Underarms",
     downtime: "Minimal",
     ordinal: "The seventh",
-    verify: "Miradry 'lasting' claim: confirm with manufacturer labeling",
     shape: "console",
   },
   {
@@ -118,9 +113,6 @@ export const devices: Device[] = [
   },
 ];
 
-export const downtimeVerify =
-  "Downtime tags are qualitative placeholders; clinic to confirm per device";
-
 export const treatmentAreas: TreatmentArea[] = [
   "Face",
   "Body",
@@ -132,11 +124,10 @@ export const treatmentAreas: TreatmentArea[] = [
 /** Secondary "full menu" index. Text only. */
 export interface MenuItem {
   name: string;
-  verify?: string;
 }
 
 export const fullMenu: MenuItem[] = [
-  { name: "Emfemme 360", verify: "Women's wellness: use cleared indication only, no 'rejuvenation' language" },
+  { name: "Emfemme 360" },
   { name: "Opus Colibri" },
   { name: "Erbium resurfacing" },
   { name: "Laser Genesis" },
@@ -175,8 +166,6 @@ export interface Concern {
   question: string;
   treatments: string[];
 }
-
-export const concernsVerify = "Treatment-to-concern mapping: clinic to confirm";
 
 export const concerns: Concern[] = [
   {

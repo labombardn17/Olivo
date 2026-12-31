@@ -12,7 +12,6 @@ import { Drift, Stagger } from "@/components/site/Motion";
 import { Crumbs, CtaBand, FaqList, LinkCard, Steps, defaultSteps } from "@/components/site/Blocks";
 import { JsonLd } from "@/components/site/JsonLd";
 import { breadcrumbs, faqSchema, serviceSchema } from "@/lib/schema";
-import { Verify } from "@/lib/verify";
 import { Arrow, Check, Phone } from "@/components/functional/Icons";
 
 export function ServiceTemplate({ s: raw, lang = "en" }: { s: Service; lang?: Lang }) {
@@ -41,7 +40,7 @@ export function ServiceTemplate({ s: raw, lang = "en" }: { s: Service; lang?: La
             <dl className="mt-10 grid grid-cols-2 gap-5 border-t border-rule pt-6 sm:grid-cols-4">
               {[[p.session, s.session.duration], [p.plan, s.session.sessions], [p.downtime, s.session.downtime], [p.where, p.whereValue]].map(([k, v]) => (<div key={k}><dt className="kicker !text-ink-2">{k}</dt><dd className="mt-1 text-[0.9375rem] font-semibold leading-snug">{v}</dd></div>))}
             </dl>
-            <p className="mt-3 text-[0.8125rem] text-ink-2">{p.facts}{s.session.verify && <Verify note={s.session.verify} />}</p>
+            <p className="mt-3 text-[0.8125rem] text-ink-2">{p.facts}</p>
           </div>
           <Drift className="img-frame shadow-[var(--shadow-card-hover)]"><Photo slot={s.image.slot} fallback={s.image.fallback} alt={s.name} lang={lang} className="aspect-[4/5] sm:aspect-[4/3] lg:aspect-[4/5]" /></Drift>
         </div>
@@ -55,7 +54,6 @@ export function ServiceTemplate({ s: raw, lang = "en" }: { s: Service; lang?: La
             <div className="prose">{s.intro.map((x) => <p key={x.slice(0, 40)}>{x}</p>)}</div>
             <ul className="mt-8 grid gap-3 sm:grid-cols-2">{s.benefits.map((b) => (<li key={b} className="flex items-start gap-3 text-[0.9375rem]"><Check className="mt-1 h-4 w-4 shrink-0 text-accent-text" />{b}</li>))}</ul>
             {concernList.length > 0 && <p className="mt-8 text-[0.9375rem] text-ink-2">{p.oftenChosen}: {concernList.map((c, i) => (<span key={c.slug}>{i > 0 && ", "}<Link href={L(`/concerns/${c.slug}`)} className="link-arrow">{c.name.toLowerCase()}</Link></span>))}.</p>}
-            {s.verify?.map((v) => <Verify key={v} note={v} />)}
           </Reveal>
           <Reveal delay={0.1}>
             <div className="card sticky top-28 p-7">

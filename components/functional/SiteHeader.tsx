@@ -5,7 +5,6 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { clinic, cta, devices, featured, nav } from "@/content/olivo";
 import { useScrolled } from "@/components/shared/useScrolled";
 import { Phone } from "./Icons";
-import { Verify } from "@/lib/verify";
 
 interface Props {
   wordmark: React.ReactNode;
@@ -68,7 +67,7 @@ export function SiteHeader({ wordmark, overlay = false }: Props) {
           )}
         </nav>
         <div className="hidden items-center gap-5 lg:flex">
-          <span className="text-[0.75rem] font-semibold tracking-[0.1em] opacity-80" aria-label="Language, English selected">EN / ES<Verify note={clinic.language.verify} /></span>
+          <span className="text-[0.75rem] font-semibold tracking-[0.1em] opacity-80" aria-label="Language, English selected">EN / ES</span>
           <a href={clinic.phoneTel} className="inline-flex items-center gap-2 text-[0.9375rem] font-medium hover:opacity-70"><Phone />{clinic.phoneDisplay}</a>
           <a href={clinic.booking} target="_blank" rel="noopener noreferrer" data-cta="primary" className="btn btn-primary btn-sm">{cta.book}</a>
         </div>
@@ -88,7 +87,7 @@ export function SiteHeader({ wordmark, overlay = false }: Props) {
                   <li key={n.href}><a href={n.href} onClick={() => setOpen(false)} className="block py-4 font-display text-[1.6rem]">{n.label}</a></li>
                 ))}
               </ul>
-              <p className="mt-6 text-[0.75rem] font-semibold tracking-[0.1em] text-ink-2">EN / ES<Verify note={clinic.language.verify} /></p>
+              <p className="mt-6 text-[0.75rem] font-semibold tracking-[0.1em] text-ink-2">EN / ES</p>
             </nav>
             <div className="container-x flex flex-col gap-3 pb-28">
               <a href={clinic.booking} target="_blank" rel="noopener noreferrer" className="btn btn-primary">{cta.primary}</a>
